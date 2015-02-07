@@ -1,1 +1,1 @@
-Welcome to the rupy wiki!
+The wiki is on [googlecode](rupy.googlecode.com).
