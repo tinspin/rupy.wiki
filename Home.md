@@ -1,1 +1,1 @@
-The wiki is on [googlecode](rupy.googlecode.com).
+The wiki is on [googlecode](http://rupy.googlecode.com).
