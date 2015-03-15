@@ -27,7 +27,7 @@
 
 ### 4. Develop ###
 
-  1. Each module describes it's own use: f.ex. if you browse to [/login](http://sprout.rupy.se/login) you should be able to login! ([model](http://rupy.se/sprout/se/rupy/sprout/Node.html), [view](https://github.com/tinspin/sprout/blob/master/res/jar/login.html) and [controller](https://github.com/tinspin/sprout/blob/master/src/se/rupy/sprout/User.java#207))
+  1. Each module describes it's own use: f.ex. if you browse to [/login](http://sprout.rupy.se/login) you should be able to login! ([model](http://rupy.se/sprout/se/rupy/sprout/Node.html), [view](https://github.com/tinspin/sprout/blob/master/res/jar/login.html) and [controller](https://github.com/tinspin/sprout/blob/master/src/se/rupy/sprout/User.java#L207))
   1. Use async for:
     * Server [response](https://github.com/tinspin/rupy/wiki/Async-Response); if you have high iowait or realtime services.
     * Client [requests](https://github.com/tinspin/rupy/blob/master/src/se/rupy/http/Async.java); if you can concurrently build the response to reduce latency.
