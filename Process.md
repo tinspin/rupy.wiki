@@ -18,7 +18,7 @@
 
 ### 3. Store ###
 
-  1. If [persistence](https://code.google.com/p/rupy/wiki/Persistence) can be a file, make it a file.
+  1. If [persistence](https://github.com/tinspin/rupy/wiki/Storage) can be a file, make it a file.
   1. If you need:
     * Index; use the file system.
     * Relations; use a graph.
@@ -27,11 +27,11 @@
 
 ### 4. Develop ###
 
-  1. Each module describes it's own use: f.ex. if you browse to [/login](http://sprout.rupy.se/login) you should be able to login! ([model](http://rupy.se/sprout/se/rupy/sprout/Node.html), [view](https://code.google.com/p/sprout/source/browse/trunk/res/jar/login.html) and [controller](https://code.google.com/p/sprout/source/browse/trunk/src/se/rupy/sprout/User.java#207))
+  1. Each module describes it's own use: f.ex. if you browse to [/login](http://sprout.rupy.se/login) you should be able to login! ([model](http://rupy.se/sprout/se/rupy/sprout/Node.html), [view](https://github.com/tinspin/sprout/blob/master/res/jar/login.html) and [controller](https://github.com/tinspin/sprout/blob/master/src/se/rupy/sprout/User.java#207))
   1. Use async for:
-    * Server [response](https://code.google.com/p/rupy/wiki/AsyncResponse); if you have high iowait or realtime services.
-    * Client [requests](https://code.google.com/p/rupy/source/browse/trunk/src/se/rupy/http/Async.java); if you can concurrently build the response to reduce latency.
-    * For top performance and speed [FUSE](https://code.google.com/p/rupy/wiki/Fuse) both.
+    * Server [response](https://github.com/tinspin/rupy/wiki/Async-Response); if you have high iowait or realtime services.
+    * Client [requests](https://github.com/tinspin/rupy/blob/master/src/se/rupy/http/Async.java); if you can concurrently build the response to reduce latency.
+    * For top performance and speed [FUSE](https://github.com/tinspin/rupy/wiki/Fuse) both.
   1. Use the same development keyboard and OS everywhere.
   1. Use JavaScript injection for modularity, over; chunked response, CO-XHR or even XSS (careful with the cookies though).
 
@@ -41,9 +41,9 @@
   1. Minimum two subdomains per service (f.ex. dev.`<`name`>`.host.com and `<`name`>`.host.com):
     * On same server provider.
     * Port 80 only.
-  1. Increase socket memory if you [serve large files](https://code.google.com/p/rupy/wiki/ServeLargeFiles).
+  1. Increase socket memory if you [serve large files](https://github.com/tinspin/rupy/wiki/Large-Files).
   1. If it makes economical sense to use Akamai your software is probably bad.
-  1. DNS Roundrobin across backbones allows for 100% uptime. But this requires a new kind of real-time distributed [persistence](https://code.google.com/p/rupy/wiki/Persistence).
+  1. DNS Roundrobin across backbones allows for 100% uptime. But this requires a new kind of real-time distributed [persistence](https://github.com/tinspin/rupy/wiki/Storage).
   1. Install, configure, [monitor](http://monitor.rupy.se) and notify yourself; even the hardcore [stuff](http://one.rupy.se/panel).
 
 **<sup>1</sup>** Micro Service Oriented Architecture an evolution of [Microservices](http://martinfowler.com/articles/microservices.html) and [SOA](http://queue.acm.org/detail.cfm?id=1142065).<br>
