@@ -10,7 +10,7 @@
 
 > _You won't need to restart Rupy every time you edit a Service (the equivalent of Servlets), there's no servlet context to be reloaded and your session state will be kept out of the box; without "out of memory" issues. This is specially welcomed when you design dynamic GUIs with Ajax and JSON since you don't have to login **again** every time you redeploy._
 
-> With rupy you can remote [hot-replace](Deployment.md) a major refactoring, without _any_ kind of interruption for your end users and _directly_ from your development station to the dev, staging or live environment cluster.
+> With rupy you can remote [hot-replace](https://github.com/tinspin/rupy/wiki/Deployment) a major refactoring, without _any_ kind of interruption for your end users and _directly_ from your development station to the dev, staging or live environment cluster.
 
 > Configuration by hot-deployment enables you to write all configurations directly in the java code instead of having the traditional XML configuration which often requires a reboot, is typo prone and always induces an extra learning step.
 
@@ -20,7 +20,7 @@
 
 **Design**
 
-> The Rupy [API](http://rupy.se/doc/) and core [design](http://code.google.com/p/rupy/wiki/Design) was built from the ground up to be simpler than the JSP and Servlet API's and their existing implementations without losing any needed functionality.
+> The Rupy [API](http://rupy.se/doc/) and core [design](https://github.com/tinspin/rupy/wiki/Design) was built from the ground up to be simpler than the JSP and Servlet API's and their existing implementations without losing any needed functionality.
 
 > At the end of 2003, Greg Wilkins, the author of the Jetty Web container and contributor to the Servlet specifications, blogged about some issues with Servlets:
 
