@@ -1,4 +1,4 @@
-<font color='red'><i><b>We now have our own cloud database:</b></i></font> [ROOT](https://code.google.com/p/rupy/wiki/Persistence)
+<font color='red'><i><b>We now have our own cloud database:</b></i></font> [ROOT](https://github.com/tinspin/rupy/wiki/Storage)
 
 For true redundancy you need to use some custom cluster datastore since we now have hosting across multiple colocations!
 
