@@ -6,7 +6,7 @@ As [RFC](https://rupy.googlecode.com/files/draft-talk-comet-stream-protocol-00.t
 
 The message energy performance per second of the test included above:<br>
 
-<table><thead><th>CPU</th><th>usage</th><th>in</th><th>out</th><th>total</th><th></th><th>watt</th><th>mess./joule</th><th> </th><th>arch.</th></thead><tbody>
+<table><thead><th>CPU</th><th>usage</th><th>in</th><th>out</th><th>total</th><th></th><th>watt</th><th></th><th>mess./joule</th><th>arch.</th></thead><tbody>
 <tr><td>3770S</td><td>0%</td><td>4.000</td><td>9.000</td><td>13.000</td><td>/ </td><td>20</td><td>= </td><td>650</td><td>x86</td></tr>
 <tr><td>4010U</td><td>7.5%</td><td>3.000</td><td>6.000</td><td>9.000</td><td>/ </td><td>10</td><td>= </td><td>900</td><td>x86</td></tr>
 <tr><td>D510MO</td><td>50%</td><td>3.000</td><td>6.000</td><td>9.000</td><td>/ </td><td>15</td><td>= </td><td>600</td><td>x86</td></tr>
