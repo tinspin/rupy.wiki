@@ -33,4 +33,4 @@ Here you can play with the numbers, 5MB (5242880) is enough for us since our lar
 
 If you have very large client files (>5MB) you could make an application and share it with bittorrent!
 
-A complementary solution is to [zip](https://code.google.com/p/rupy/wiki/GZIPService) your uncompressed static files.
+A complementary solution is to [zip](https://github.com/tinspin/rupy/wiki/GZIP-Service) your uncompressed static files.
