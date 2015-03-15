@@ -1,4 +1,4 @@
-<font color='red'><i><b>This covers Javascript longpoll</b></i></font> for custom client and Flash use [cometstream](https://code.google.com/p/rupy/wiki/CometStream).
+<font color='red'><i><b>This covers Javascript longpoll</b></i></font> for custom client and Flash use [cometstream](https://github.com/tinspin/rupy/wiki/Comet-Stream).
 
 | XHR | XMLHttpRequest |
 |:----|:---------------|
