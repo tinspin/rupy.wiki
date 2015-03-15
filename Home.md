@@ -1,4 +1,4 @@
-<font color='green'><i>THE ÂµSOA PLATFORM</i></font>
+<font color='green'><i>THE µSOA PLATFORM</i></font>
 
 _Since google disabled the addition of new downloads_<br>the latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a> or <a href='https://github.com/tinspin/rupy'>github</a>.<br>
 <br>
