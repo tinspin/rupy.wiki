@@ -46,8 +46,4 @@ deployment and low latency multicast messaging between local <br>
 applications in the cluster.<br>
 <b><sup>4</sup></b> With rupy you can deploy a completely new release without the <br>
 users being logged out. This is very convenient during development <br>
-too.<br>
-<br>
-<a href='http://rupy.se'><img src='http://host.rupy.se/powered.png' /></a>
-<a href='http://bitcoinbankbook.com'><img src='http://host.rupy.se/btc.png' /></a>
-<a href='http://raspberrypi.org'><img src='http://host.rupy.se/rpi.png' /></a>
+too.
