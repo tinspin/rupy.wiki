@@ -37,8 +37,8 @@ blogger.<br>
 <tr><td>                      </td><td> 505 Not Supported         </td><td>                 </td></tr></tbody></table>
 
 <b><sup>1</sup></b> Not as overengineered as websockets.<br>
-<b><sup>2</sup></b> It only consumes ~15µJ per request, but the biggest gain <br>
-is that idle power is around 1W (which is equivalent to other <br>
+<b><sup>2</sup></b> It only consumes ~5µJ per request, but the biggest gain <br>
+is that idle power is around 0.3W (which is equivalent to other <br>
 processors sleep) and since web servers are mostly underutilized <br>
 this is where you save the majority of energy.<br>
 <b><sup>3</sup></b> Our cluster is made up of raspberry pi's. We enable cluster hot <br>
