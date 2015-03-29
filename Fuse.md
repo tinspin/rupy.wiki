@@ -64,7 +64,7 @@ You can imagine that the compounded savings in terms of time and wait are huge, 
 
 If you want to use [µSOA](https://code.google.com/p/rupy/wiki/Process) this is the most performant way to build your services network.
 
-You can even use this as a load balancer.
+We will use this as the intra-node load balancer for [host.rupy.se](http://host.rupy.se).
 
 Another use case for this is our cluster database [ROOT](https://code.google.com/p/rupy/wiki/Persistence).
 
