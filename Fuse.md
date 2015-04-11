@@ -66,7 +66,7 @@ If you want to use [µSOA](https://code.google.com/p/rupy/wiki/Process) this is 
 
 We will use this as the intra-node load balancer for [host.rupy.se](http://host.rupy.se).
 
-Another use case for this is our cluster database [ROOT](https://code.google.com/p/rupy/wiki/Persistence).
+Another use case for this is our cluster database [ROOT](https://github.com/tinspin/rupy/wiki/Storage).
 
 This [example](http://root.rupy.se/fuse) fuses data <font color='5CCD5C'><code>asyn</code></font> from multiple servers to your browser ASAP on a raspberry pi with zero thread <font color='red'><code>IO-wait</code></font>:
 ```
