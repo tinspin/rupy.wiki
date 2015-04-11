@@ -22,7 +22,7 @@ rupy is inherently non-blocking asynchronous, which makes it the <br>
 ideal candidate for high concurrency real-time applications pushing <br>
 dynamic data.<br>
 <br>
-Tested with <a href='http://jakarta.apache.org/jmeter/'>jmeter</a>, rupy performs ~1.000 messages per second <br>
+Tested with siege, rupy performs ~1.000 messages per second <br>
 on a raspberry pi 1 (try the competition for that). If you want a real- <br>
 world example of rupy in action head over to <a href='http://sprout.googlecode.com'>sprout</a>; a simple <br>
 blogger.<br>
