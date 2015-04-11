@@ -62,7 +62,7 @@ Another way to describe this is time and <font color='red'><code>IO-wait</code><
 
 You can imagine that the compounded savings in terms of time and wait are huge, specially when the system grows in concurrency and depth. As a matter of fact, you can't scale at all without <font color='5CCD5C'><code>asyn</code></font> `req` and with <font color='5CCD5C'><code>asyn</code></font> `req` & `res` you're far better off.
 
-If you want to use [µSOA](https://code.google.com/p/rupy/wiki/Process) this is the most performant way to build your services network.
+If you want to use [µSOA](https://github.com/tinspin/rupy/wiki/Process) this is the most performant way to build your services network.
 
 We will use this as the intra-node load balancer for [host.rupy.se](http://host.rupy.se).
 
