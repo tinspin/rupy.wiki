@@ -15,7 +15,7 @@ The JSON objects and indexes are stored as a plain file (symbolic hard link). Th
 
 TODO:
 
-  1. ~~new [async](https://github.com/tinspin/rupy/blob/master/src/se/rupy/http/Async.java) client~~
+  1. ~~new [async](http://root.rupy.se/code) client~~
   1. ~~_edit node_~~
   1. ~~_sort node_ text index~~
   1. ~~_link node_ relation graph~~
