@@ -1,8 +1,8 @@
 <font color='red'><b><i>NEW</i></b></font> [Aeon Alpha](http://aeonalpha.com) is an example of Comet Stream on rupy.
 
-You can now [stream](http://rupy.googlecode.com/files/talk-1.1.zip) messages over HTTP with rupy.
+You can now [stream](http://rupy.se/talk.zip) messages over HTTP with rupy.
 
-As [RFC](https://rupy.googlecode.com/files/draft-talk-comet-stream-protocol-00.txt) I supply this reference implementation.<font color='red'> - Termination is now \n for this text based implementation.</font>
+As RFC I supply this reference implementation.<font color='red'> - Termination is now \n for this text based implementation.</font>
 
 The message energy performance per second of the test included above:<br>
 
