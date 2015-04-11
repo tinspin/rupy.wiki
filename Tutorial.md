@@ -5,7 +5,7 @@
 
 ### local ###
 
-> Download the [page](http://rupy.googlecode.com/files/page-0.6.zip) application, together with the latest [rupy](http://rupy.googlecode.com/files/rupy-1.1.zip) and extract them to the same folder. Go to the http/ folder first and start rupy with either the _run.bat_ or _run.sh_ script depending on your OS. Then go to the page/ folder and run the _ant local_ task, this should build and deploy the test application to your rupy server. Now try browsing to http://localhost:8000.
+> Download the [page](http://rupy.se/page.zip) application, together with the latest [rupy](http://rupy.se/rupy.zip) and extract them to the same folder. Go to the http/ folder first and start rupy with either the _run.bat_ or _run.sh_ script depending on your OS. Then go to the page/ folder and run the _ant local_ task, this should build and deploy the test application to your rupy server. Now try browsing to http://localhost:8000.
 
 ---
 
