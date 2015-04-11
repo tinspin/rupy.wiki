@@ -3,7 +3,7 @@
 The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a>.<br>
 <br>
 <font color='purple'><i>NEW</i></font> - Async <a href='https://github.com/tinspin/rupy/wiki/Fuse'>FUSE</a> and <a href='https://github.com/tinspin/rupy/wiki/Storage'>ROOT</a> cloud database.<br>
-<font color='red'><i>NEW</i></font> - Version <a href='http://rupy.googlecode.com/files/rupy-1.1.zip'>1.1</a> with real-time <a href='https://github.com/tinspin/rupy/wiki/Comet-Stream'>cometstream</a><b><sup>1</sup></b>.<br>
+<font color='red'><i>NEW</i></font> - Version <a href='http://rupy.se/rupy.zip'>1.1</a> with real-time <a href='https://github.com/tinspin/rupy/wiki/Comet-Stream'>cometstream</a><b><sup>1</sup></b>.<br>
 <font color='orange'><i>NEW</i></font> - Perfect<b><sup>2</sup></b> for distributed raspberry pi 2 cluster.<br>
 <font color='lightblue'><i>NEW</i></font> - Try our <a href='http://en.wikipedia.org/wiki/Platform_as_a_service'>PaaS</a><b><sup>3</sup></b> solution: <a href='http://host.rupy.se'>host.rupy.se</a>, now with <a href='https://github.com/tinspin/rupy/wiki/Tutorial#remote'>tutorial</a>.<br>
 <br>
