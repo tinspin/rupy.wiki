@@ -20,7 +20,7 @@ Type _/list_ for channel listing and _/color `<rrggbb>`_ to change color.
 
 With XDR long-poll you can add the chat widget to any page, notwithstanding of platform and domain, without serverside modifications. In a few rows of html, some images, one css and js file; you're truly minutes away from having your own industrial strength, real-time, comet chat; accessible from behind the thickest of firewalls.
 
-Try it now: [download](http://rupy.googlecode.com/files/talk-client-0.5.zip)!
+Try it now: [download](http://rupy.se/talk.zip)!
 
 
 ---
@@ -38,7 +38,7 @@ In web-browser context also known as 'Ajax Push', see [Comet](http://en.wikipedi
 ---
 
 
-Download the [talk](http://rupy.googlecode.com/files/talk-1.1.zip) application and extract it. Enter the extracted talk/ folder and start rupy with either the _run.bat_ or _run.sh_ script depending on your OS. Then run _ant_ in that same talk/ folder, this should build and deploy the talk.jar application to your rupy server. Lastly, browse to http://localhost:8000/talk.html and chat in real-time over HTTP!
+Download the [talk](http://rupy.se/talk.zip) application and extract it. Enter the extracted talk/ folder and start rupy with either the _run.bat_ or _run.sh_ script depending on your OS. Then run _ant_ in that same talk/ folder, this should build and deploy the talk.jar application to your rupy server. Lastly, browse to http://localhost:8000/talk.html and chat in real-time over HTTP!
 
 If you want to use rupy talk with apache enable mod\_proxy and add something along these lines:
 ```
