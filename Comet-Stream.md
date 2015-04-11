@@ -2,7 +2,9 @@
 
 You can now [stream](http://rupy.se/talk.zip) messages over HTTP with rupy.
 
-As RFC I supply this reference implementation.<font color='red'> - Termination is now \n for this text based implementation.</font>
+As RFC I supply this reference implementation.
+
+**Termination is now \n for this text based implementation.**
 
 The message energy performance per second of the test included above:<br>
 
