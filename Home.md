@@ -1,3 +1,5 @@
+![](http://binarytask.com/logo.png)
+
 <font color='green'><i>THE µSOA PLATFORM</i></font>
 
 The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a>.<br>
