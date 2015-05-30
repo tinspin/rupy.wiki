@@ -23,9 +23,4 @@ TODO:
   1. pagination in lists
   1. _trim node_ & _link_
 
-WISH:
-
-  1. link _node_ many-to-many-to-many... relations, you can do this by folder path.
-  1. replicate any file, images would be nice!
-
 Source: [User](http://root.rupy.se/code?path=/User.java), [Root](http://root.rupy.se/code?path=/Root.java)
