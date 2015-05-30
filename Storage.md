@@ -20,7 +20,6 @@ TODO:
   1. ~~_sort node_ text index~~
   1. ~~_link node_ relation graph~~
   1. ~~_find node_ full text search~~
-  1. binary file table data
   1. pagination in lists
   1. _trim node_ & _link_
 
