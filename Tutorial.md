@@ -26,7 +26,7 @@ We have started the development of [sprout](http://sprout.googlecode.com), a sim
 Let's create a rootservice (when you browse to "/") that returns 'hello'.
 ```
 import se.rupy.http.*;
-public Hello extends Service {
+public class Hello extends Service {
 	public String path() { return "/"; }
 	public void filter(Event event) throws Event, Exception {
 		event.output().print("hello");
