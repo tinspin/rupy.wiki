@@ -20,7 +20,8 @@ TODO:
   1. ~~_sort node_ text index~~
   1. ~~_link node_ relation graph~~
   1. ~~_find node_ full text search~~
-  1. pagination in lists
+  1. ~~pagination in lists~~
+  1. optimize full text search
   1. _trim node_ & _link_
 
 Source: [User](http://root.rupy.se/code?path=/User.java), [Root](http://root.rupy.se/code?path=/Root.java)
