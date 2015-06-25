@@ -9,8 +9,9 @@ The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</
 <font color='orange'><i>NEW</i></font> - Perfect<b><sup>2</sup></b> for distributed raspberry pi 2 cluster.<br>
 <font color='lightblue'><i>NEW</i></font> - Try our <a href='http://en.wikipedia.org/wiki/Platform_as_a_service'>PaaS</a><b><sup>3</sup></b> solution: <a href='http://host.rupy.se'>host.rupy.se</a>, now with <a href='https://github.com/tinspin/rupy/wiki/Tutorial#remote'>tutorial</a>.<br>
 <br>
-Weighing 94KB, rupy is probably the smallest, fastest and most <br>
-energy efficient HTTP application server in the world.<br>
+Weighing 138KB, rupy is probably the smallest, fastest and most <br>
+energy efficient HTTP application server in the world. It also <br>
+contains a distributed database.<br>
 <br>
 With rupy you get a similar simplicity to interpreted development <br>
 (like php, ruby or node) but with high performance and seamless <br>
