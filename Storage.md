@@ -5,7 +5,7 @@ Ordinary databases are not secure or redundant in a distributed cluster environm
 
 > _Database clients don't use async HTTP; you can't scale them easily._
 
-On the other hand modern file systems are now cheap and fast (ext4) and async is becoming common place; See the entry on [FUSE](https://github.com/tinspin/rupy/wiki/Fuse) to learn more on how you can scale any [µSOA](https://github.com/tinspin/rupy/wiki/Process) cluster with async HTTP.
+On the other hand modern file systems can now index (ext4) and async is becoming common place; See the entry on [FUSE](https://github.com/tinspin/rupy/wiki/Fuse) to learn more on how you can scale any [µSOA](https://github.com/tinspin/rupy/wiki/Process) cluster with async HTTP.
 
 ROOT takes a little bit from all NoSQL databases: document, key-value and graph; It's basically a key-value store (Base58-JSON) with indexing (that we call sort) on custom fields (including full text search) in the JSON and graph relationships between the key-values.
 
