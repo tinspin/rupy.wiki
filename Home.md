@@ -2,6 +2,8 @@
 
 <font color='green'><i>THE µSOA PLATFORM</i></font>
 
+"I still fervently believe that the only way to make software secure, reliable, and fast is to make it small. Fight Features." - Andrew S. Tanenbaum
+
 The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a>.<br>
 <br>
 <font color='purple'><i>NEW</i></font> - Async <a href='https://github.com/tinspin/rupy/wiki/Fuse'>FUSE</a> and <a href='https://github.com/tinspin/rupy/wiki/Storage'>ROOT</a> cloud database.<br>
