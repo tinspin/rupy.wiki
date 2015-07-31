@@ -1,5 +1,7 @@
 This requires latest [rupy](http://rupy.se/rupy.zip).
 
+First, watch this part of a webinar explaining resource starvation: [Konrad Malawski](https://www.youtube.com/watch?t=1370&v=fNEZtx1VVAk)
+
 This is how the current client/server tools work in a co-operative solution:
 
 ```
