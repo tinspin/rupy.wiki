@@ -28,8 +28,7 @@ Source: [User](http://root.rupy.se/code?path=/User.java), [Root](http://root.rup
 
 More example code will follow, just organizing stuff here:
 
-`
-Async.Work node = new Async.Work(event) {
+`Async.Work node = new Async.Work(event) {
 	public void send(Async.Call call) throws Exception {
 		call.post("/node", "Host:btcx.rupy.se", ("json=" + URLEncoder.encode(json, "UTF-8") + "&sort=key,mail&create").getBytes("utf-8"));
 	}
@@ -81,38 +80,35 @@ Async.Work node = new Async.Work(event) {
 };
 
 event.daemon().client().send("localhost", node, 30);
-throw event;
-`
+throw event;`
 
-`
-	public static class Login extends Service {
-		public String path() { return "/login"; }
-		public void filter(Event event) throws Event, Exception {
-			event.query().parse();
+`public static class Login extends Service {
+	public String path() { return "/login"; }
+	public void filter(Event event) throws Event, Exception {
+		event.query().parse();
 			
-			String mail = event.string("mail");
-			String pass = event.string("pass");
+		String mail = event.string("mail");
+		String pass = event.string("pass");
 
-			if(mail.length() > 0 && pass.length() > 0) {
-				File file = new File(Root.home() + "/node/user/mail" + Root.path(mail));
+		if(mail.length() > 0 && pass.length() > 0) {
+			File file = new File(Root.home() + "/node/user/mail" + Root.path(mail));
 
-				if(!file.exists()) {
-					System.out.println(file);
-					error(event, "Anv&auml;ndare ej funnen.");
-				}
-
-				JSONObject user = new JSONObject(Root.file(file));
-
-				if(Deploy.hash(pass, "SHA").equals(user.getString("pass"))) {
-					event.session().put("user", user);
-				}
-				else {
-					error(event, "Fel l&ouml;senord.");
-				}
+			if(!file.exists()) {
+				System.out.println(file);
+				error(event, "Anv&auml;ndare ej funnen.");
 			}
 
-			event.reply().header("Location", "user");
-			event.reply().code("302 Found");
+			JSONObject user = new JSONObject(Root.file(file));
+
+			if(Deploy.hash(pass, "SHA").equals(user.getString("pass"))) {
+				event.session().put("user", user);
+			}
+			else {
+				error(event, "Fel l&ouml;senord.");
+			}
 		}
+
+		event.reply().header("Location", "user");
+		event.reply().code("302 Found");
 	}
-`
+}`
