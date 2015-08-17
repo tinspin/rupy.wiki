@@ -25,3 +25,94 @@ TODO:
   1. _trim node_ & _link_
 
 Source: [User](http://root.rupy.se/code?path=/User.java), [Root](http://root.rupy.se/code?path=/Root.java)
+
+More example code will follow, just organizing stuff here:
+
+`
+Async.Work node = new Async.Work(event) {
+	public void send(Async.Call call) throws Exception {
+		call.post("/node", "Host:btcx.rupy.se", ("json=" + URLEncoder.encode(json, "UTF-8") + "&sort=key,mail&create").getBytes("utf-8"));
+	}
+
+	public void read(String host, String body) throws Exception {
+		//System.out.println(body);
+
+		try {
+			final JSONObject user = new JSONObject(body);
+			event.query().put("user", user);
+
+			// In this example the user is linked upon creation.
+			// <somekey> has to be replaced with a manually created key.
+			Async.Work link = new Async.Work(event) {
+				public void send(Async.Call call) throws Exception {
+					call.post("/link", "Host:btcx.rupy.se", ("pkey=<somekey>&ckey=" + user.getString("key") + "&ptype=type&ctype=user").getBytes("utf-8"));
+				}
+
+				public void read(String host, String body) throws Exception {
+					//System.out.println(body);
+
+					if(body.length() > 1) {
+						// ouch
+					}
+
+					event.reply().wakeup();
+				}
+
+				public void fail(String host, Exception e) throws Exception {
+					e.printStackTrace();
+					event.query().put("fail", e.toString() + "[" + local + "]");
+					event.reply().wakeup();
+				}
+			};
+
+			event.daemon().client().send("localhost", link, 30);
+		}
+		catch(Exception e) {
+			event.query().put("fail", body);
+			event.reply().wakeup();
+		}
+	}
+
+	public void fail(String host, Exception e) throws Exception {
+		e.printStackTrace();
+		event.query().put("fail", e.toString() + "[" + local + "]");
+		event.reply().wakeup();
+	}
+};
+
+event.daemon().client().send("localhost", node, 30);
+throw event;
+`
+
+`
+	public static class Login extends Service {
+		public String path() { return "/login"; }
+		public void filter(Event event) throws Event, Exception {
+			event.query().parse();
+			
+			String mail = event.string("mail");
+			String pass = event.string("pass");
+
+			if(mail.length() > 0 && pass.length() > 0) {
+				File file = new File(Root.home() + "/node/user/mail" + Root.path(mail));
+
+				if(!file.exists()) {
+					System.out.println(file);
+					error(event, "Anv&auml;ndare ej funnen.");
+				}
+
+				JSONObject user = new JSONObject(Root.file(file));
+
+				if(Deploy.hash(pass, "SHA").equals(user.getString("pass"))) {
+					event.session().put("user", user);
+				}
+				else {
+					error(event, "Fel l&ouml;senord.");
+				}
+			}
+
+			event.reply().header("Location", "user");
+			event.reply().code("302 Found");
+		}
+	}
+`
