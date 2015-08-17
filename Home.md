@@ -6,7 +6,7 @@ Rupy is Reactive: http://www.reactivemanifesto.org
 
 "I still fervently believe that the only way to make software secure, reliable, and fast is to make it small. Fight Features." - Andrew S. Tanenbaum
 
-The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a>.<br>
+The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a>, latest javadoc here: <a href='http://rupy.se/doc'>doc</a><br>
 <br>
 <font color='purple'><i>NEW</i></font> - Async <a href='https://github.com/tinspin/rupy/wiki/Fuse'>FUSE</a> and <a href='https://github.com/tinspin/rupy/wiki/Storage'>ROOT</a> cloud database.<br>
 <font color='red'><i>NEW</i></font> - Version <a href='http://rupy.se/rupy.zip'>1.1</a> with real-time <a href='https://github.com/tinspin/rupy/wiki/Comet-Stream'>cometstream</a><b><sup>1</sup></b>.<br>
