@@ -22,7 +22,7 @@ You can try it quickly by going to this flash demo:<br>
 Or right-clicking these two links and opening them <br>
 in different tabs/windows/devices (so you can see the stream in real-time):<br>
 <br>
-<blockquote>HTTP | <a href='http://talk.rupy.se/pull?name=one'>one</a> | < "hello" | <a href='http://talk.rupy.se/push?name=two&message=hello%3Cbr%3E'>two</a> | <font color='red'> - <del>Chrome doesn't render without a html tag now.</del> Now it does again.</font></blockquote>
+<blockquote>HTTP | <a href='http://talk.rupy.se/pull?name=one'>one</a> | &lt; "hello" | <a href='http://talk.rupy.se/push?name=two&message=hello%3Cbr%3E'>two</a> | <font color='red'> - <del>Chrome doesn't render without a html tag now.</del> Now it does again.</font></blockquote>
 
 <blockquote>event-stream | <a href='http://talk.rupy.se/event.html'>one</a> | < "hello" | <a href='http://talk.rupy.se/push?name=two&message=hello%3Cbr%3E'>two</a> |</blockquote>
 
