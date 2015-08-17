@@ -28,7 +28,8 @@ Source: [User](http://root.rupy.se/code?path=/User.java), [Root](http://root.rup
 
 More example code will follow, just organizing stuff here:
 
-`Async.Work node = new Async.Work(event) {
+```
+Async.Work node = new Async.Work(event) {
 	public void send(Async.Call call) throws Exception {
 		call.post("/node", "Host:btcx.rupy.se", ("json=" + URLEncoder.encode(json, "UTF-8") + "&sort=key,mail&create").getBytes("utf-8"));
 	}
@@ -80,9 +81,11 @@ More example code will follow, just organizing stuff here:
 };
 
 event.daemon().client().send("localhost", node, 30);
-throw event;`
+throw event;
+```
 
-`public static class Login extends Service {
+```
+public static class Login extends Service {
 	public String path() { return "/login"; }
 	public void filter(Event event) throws Event, Exception {
 		event.query().parse();
@@ -111,4 +114,5 @@ throw event;`
 		event.reply().header("Location", "user");
 		event.reply().code("302 Found");
 	}
-}`
+}
+```
