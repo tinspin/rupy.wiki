@@ -34,6 +34,7 @@
     * For top performance and speed [FUSE](https://github.com/tinspin/rupy/wiki/Fuse) both.
   1. Use the same development keyboard and OS everywhere.
   1. Use JavaScript injection for modularity, over; chunked response, CO-XHR or even XSS (careful with the cookies though).
+  1. Use SVG, they work in every browser now!
 
 
 ### 5. Host ###
