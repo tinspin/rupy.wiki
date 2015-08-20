@@ -2,7 +2,7 @@
 
 <font color='green'><i>THE µSOA PLATFORM</i></font>
 
-Rupy is Reactive: http://www.reactivemanifesto.org
+Rupy is <a href="http://www.reactivemanifesto.org">Reactive</a>.
 
 "I still fervently believe that the only way to make software secure, reliable, and fast is to make it small. Fight Features." - Andrew S. Tanenbaum
 
