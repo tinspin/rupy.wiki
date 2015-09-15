@@ -39,7 +39,8 @@
 
 ### 5. Host ###
 
-  1. Minimum two subdomains per service (f.ex. dev.`<`name`>`.host.com and `<`name`>`.host.com):
+  1. Two subdomains per service (f.ex. test.`<`name`>`.host.com and `<`name`>`.host.com):
+    * If you have more than _test_ and _live_ you are over engineering.
     * On same server provider.
     * Port 80 only.
   1. Increase socket memory if you [serve large files](https://github.com/tinspin/rupy/wiki/Large-Files).
