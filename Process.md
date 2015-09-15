@@ -39,7 +39,7 @@
 
 ### 5. Host ###
 
-  1. Two subdomains per service (f.ex. test.`<`name`>`.host.com and `<`name`>`.host.com):
+  1. Two subdomains per service.
     * If you have more than _test_ and _live_ you are over engineering.
     * On same server provider.
     * Port 80 only.
