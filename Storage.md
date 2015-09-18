@@ -30,6 +30,8 @@ Source: [User](http://root.rupy.se/code?path=/User.java), [Root](http://root.rup
 
 More example code will follow, just organizing stuff here:
 
+Register:
+
 ```
 Async.Work node = new Async.Work(event) {
 	public void send(Async.Call call) throws Exception {
@@ -85,6 +87,8 @@ Async.Work node = new Async.Work(event) {
 event.daemon().client().send("localhost", node, 30);
 throw event;
 ```
+
+Login:
 
 ```
 public static class Login extends Service {
