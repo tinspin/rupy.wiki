@@ -1,4 +1,4 @@
-<font color='red'><b><i>NEW</i></b></font> [BTCX Merchant](http://bt.cx/merchant) is an example of Comet Stream on rupy.
+<font color='red'><b><i>NEW</i></b></font> [BTCX Merchant](http://bt.cx/merchant) is an example of Root on rupy.
 
 This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 
