@@ -1,3 +1,5 @@
+![](https://pbs.twimg.com/media/CMyiLuKUwAA6l-V.jpg)
+
 ### 1. Guide ###
 
   1. **µSOA<sup>1</sup>**: _One developer per microservice.**<sup>2</sup>**_ HTTP is the only interface between _everything_.
