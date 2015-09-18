@@ -7,7 +7,7 @@
   1. **Architecture**: The developer is completely free to choose any software (languages, tools, persistence etc.) of the service.
   1. **Turnaround**: Maximum build & deploy time on _live_ is how long it takes for you to switch to the test client. (1-2 seconds)
   1. **Ownership**: The developer owns and is responsible for the service _everywhere_ at all times.
-  1. **Errors**: Should be pushed from each live client to the service developers mobile phone in realtime.
+  1. **Errors**: Should be pushed from each live client to the service developers smart watch in realtime.
   1. **TDD**: Test only what makes development slip due to complexity.
 
 ### 2. Manage ###
