@@ -33,7 +33,7 @@ More example code will follow, just organizing stuff here:
 ```
 Async.Work node = new Async.Work(event) {
 	public void send(Async.Call call) throws Exception {
-		call.post("/node", "Host:btcx.rupy.se", ("json=" + URLEncoder.encode(json, "UTF-8") + "&sort=key,mail&create").getBytes("utf-8"));
+		call.post("/node", "Host:test.rupy.se", ("json=" + URLEncoder.encode(json, "UTF-8") + "&sort=key,mail&create").getBytes("utf-8"));
 	}
 
 	public void read(String host, String body) throws Exception {
@@ -47,7 +47,7 @@ Async.Work node = new Async.Work(event) {
 			// <somekey> has to be replaced with a manually created key.
 			Async.Work link = new Async.Work(event) {
 				public void send(Async.Call call) throws Exception {
-					call.post("/link", "Host:btcx.rupy.se", ("pkey=<somekey>&ckey=" + user.getString("key") + "&ptype=type&ctype=user").getBytes("utf-8"));
+					call.post("/link", "Host:test.rupy.se", ("pkey=<somekey>&ckey=" + user.getString("key") + "&ptype=type&ctype=user").getBytes("utf-8"));
 				}
 
 				public void read(String host, String body) throws Exception {
