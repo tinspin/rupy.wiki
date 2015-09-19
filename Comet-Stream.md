@@ -57,7 +57,7 @@ public class Stream {
 	private Socket pull, push;
 	private Async async;
 	
-	public class State {
+	private class State {
 		public Socket socket = null;
 		public const int size = 32768;
 		public byte[] data = new byte[size];
@@ -73,7 +73,7 @@ public class Stream {
 		//policy = Security.PrefetchSocketPolicy(host, port); // policy
 		
 		if(!policy)
-			throw new Exception("Policy (" + host + ":" + port + ") Failed");
+			throw new Exception("Policy (" + host + ":" + port + ") failed.");
 			
 		this.async = async;
 		
