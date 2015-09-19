@@ -37,8 +37,7 @@ be trying it at the same time.</blockquote>
 <blockquote>IE doesen't render until a certain amount is <br>
 received, so hold down F5 in <i>two</i> for a while.</blockquote>
 
-This code allows you to send and receive dynamic chunks with C#:<br>
-<br>
+This code allows you to send and receive dynamic chunks with C#:
 ```
 //using UnityEngine; // policy
 using System;
@@ -184,8 +183,7 @@ public class Fuse {
 }
 ```
 
-This code allows you to receive dynamic chunks with flash:<br>
-<br>
+This code allows you to receive dynamic chunks with flash:
 ```
 ﻿package {
 	import flash.display.*;
