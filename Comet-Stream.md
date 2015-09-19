@@ -102,15 +102,14 @@ public class Fuse {
 	 * Not thread safe, only call from one thread.
 	 */
 	public void send(String message) {
-		String data = "POST /push HTTP/1.1\r\n"
+		byte[] data = new byte[64];
+		String text = "POST /push HTTP/1.1\r\n"
 				    + "Host: " + host + "\r\n"
 					+ "Head: less\r\n\r\n" // enables TCP no delay
 					+ message;
 		
-		int sent = push.Send(Encoding.ASCII.GetBytes(data));
-		
-		byte[] bytes = new byte[64];
-		int read = push.Receive(bytes);
+		int sent = push.Send(Encoding.ASCII.GetBytes(text));
+		int read = push.Receive(data);
 	}
 	
 	private void callback(IAsyncResult ar) {
