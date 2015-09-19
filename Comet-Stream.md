@@ -67,7 +67,7 @@ public class Stream {
 		void Receive(String message);
 	}
 
-	public Stream(Async async) {
+	public Stream(String name, Async async) {
 		bool policy = true;
 		
 		//policy = Security.PrefetchSocketPolicy(host, port); // policy
@@ -86,7 +86,7 @@ public class Stream {
 		push.Connect(remote);
 		pull.Connect(remote);
 		
-		String data = "GET /pull?name=one HTTP/1.1\r\n"
+		String data = "GET /pull?name=" + name + " HTTP/1.1\r\n"
 				    + "Host: " + host + "\r\n"
 					+ "Head: less\r\n\r\n"; // enables TCP no delay
 					
@@ -147,7 +147,7 @@ public class Stream {
 	// ------------- USAGE -------------
 	
 	public static void Main() {
-		Stream stream = new Stream(new Receiver());
+		Stream stream = new Stream("one", new Receiver());
 		
 		for(int i = 0; i < 10; i++) {
 			Thread.Sleep(2000);
