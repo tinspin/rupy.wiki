@@ -46,11 +46,11 @@ using System.Net.Sockets;
 using System.Threading;
 using System.Text;
 
-/* Fuse is a real-time comet stream plugin for rupy.
+/* A real-time comet stream plugin for rupy.
  * For unity policy check, uncomment lines with: // policy
  * For usage scroll down to main() method.
  */
-public class Fuse {
+public class Stream {
 	public String host = "talk.rupy.se";
 	public int port = 80;
 	
