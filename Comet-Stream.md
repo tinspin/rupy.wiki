@@ -67,7 +67,7 @@ public class Stream {
 		void Receive(String message);
 	}
 
-	public Fuse(Async async) {
+	public Stream(Async async) {
 		bool policy = true;
 		
 		//policy = Security.PrefetchSocketPolicy(host, port); // policy
@@ -147,11 +147,11 @@ public class Stream {
 	// ------------- USAGE -------------
 	
 	public static void Main() {
-		Fuse fuse = new Fuse(new Receiver());
+		Stream stream = new Stream(new Receiver());
 		
 		for(int i = 0; i < 10; i++) {
 			Thread.Sleep(2000);
-			fuse.send("name=two&message=hello");
+			stream.send("name=two&message=hello");
 		}
 	}
 	
