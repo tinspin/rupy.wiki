@@ -92,8 +92,6 @@ public class Fuse {
 					
 		int sent = pull.Send(Encoding.ASCII.GetBytes(data));
 		
-		//System.Console.WriteLine("Sent: " + sent);
-		
 		State state = new State();
 		state.socket = pull;
 		
@@ -111,12 +109,8 @@ public class Fuse {
 		
 		int sent = push.Send(Encoding.ASCII.GetBytes(data));
 		
-		//System.Console.WriteLine("Sent: " + sent);
-		
 		byte[] bytes = new byte[64];
 		int read = push.Receive(bytes);
-		
-		//Console.WriteLine("Push: {0}", Encoding.ASCII.GetString(bytes, 0, read));
 	}
 	
 	private void callback(IAsyncResult ar) {
@@ -126,31 +120,18 @@ public class Fuse {
 			
 			if(read > 0) {
 				String text = Encoding.ASCII.GetString(state.data, 0, read);
-            	
-				//System.Console.WriteLine("[" + text + "]");
-            	
 				String[] split = text.Split(new string[] { "\r\n" }, StringSplitOptions.None);
-				
-				//System.Console.WriteLine(split.Length);
-				
+
 				if(!split[0].StartsWith("HTTP")) {
 					int length = split[0].Length + int.Parse(split[0]) + 4;
-
-					//System.Console.WriteLine(read + "/" + length);
 
 					if(length != read) {
 						System.Console.WriteLine("AooB: " + read + "/" + length);
 					}
-					
-					//System.Console.WriteLine("[" + split[1] + "]");
 
 					String[] messages = split[1].Split('\n');
-					
-					//System.Console.WriteLine(messages.Length);
-				
+
 					for(int i = 0; i < messages.Length; i++) {
-						//System.Console.WriteLine("[" + messages[i] + "]");
-					
 						if(messages[i].Length > 0) {
 							this.async.Receive(messages[i]);
 						}
