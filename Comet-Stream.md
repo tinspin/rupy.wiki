@@ -187,121 +187,121 @@ public class Fuse {
 This code allows you to receive dynamic chunks with flash:<br>
 <br>
 ```
-package {<br>
-	import flash.display.*;<br>
-	import flash.system.*;<br>
-	import flash.errors.*;<br>
-	import flash.events.*;<br>
-	import flash.utils.*;<br>
-	import flash.text.*;<br>
-	import flash.net.*;<br>
-<br>
-	public class stream extends flash.display.MovieClip {<br>
-		var host = "talk.rupy.se";<br>
-		var port = 80;<br>
-		var pull, push; // sockets<br>
-		var id = 1;<br>
-		var output;<br>
-		var first = true;<br>
-		var length = 120;<br>
-		var sleep = 20;<br>
-		var start;<br>
-		<br>
-		public function stream() {<br>
-			output = new TextField();<br>
-			output.width = 400;<br>
-			output.height = 400;<br>
-			output.multiline = true;<br>
-			<br>
-			addChild(output);<br>
-			<br>
-			output.appendText("security...");<br>
-<br>
-			pull = socket(pull_data, pull_connect);<br>
-		}<br>
-<br>
-		function socket(data, connect):Socket {<br>
-			try {<br>
-				var socket = new Socket();<br>
-				socket.addEventListener(IOErrorEvent.IO_ERROR, error);<br>
-				socket.addEventListener(SecurityErrorEvent.SECURITY_ERROR, error);<br>
-				socket.addEventListener(ProgressEvent.SOCKET_DATA, data); <br>
-				socket.addEventListener(Event.CONNECT, connect);<br>
-				socket.connect(host, port);<br>
-				return socket;<br>
-			} catch(error) {<br>
-				output.appendText(error + "\n");<br>
-			}<br>
-			<br>
-			return null;<br>
-		}<br>
-<br>
-		function pull_connect(event) {<br>
-			output.appendText(" done \n");<br>
-			<br>
-			start = new Date().getTime();<br>
-			<br>
-			pull.writeUTFBytes("GET /pull?name=one HTTP/1.1\r\n");<br>
-			pull.writeUTFBytes("Host: " + host + "\r\n");<br>
-			pull.writeUTFBytes("Head: less\r\n"); // enables TCP no delay<br>
-			pull.writeUTFBytes("\r\n");<br>
-			pull.flush();<br>
-			<br>
-			push = socket(push_data, push_connect);<br>
-		}<br>
-<br>
-		function push_connect(event) {<br>
-			//var timer = new Timer(sleep, length);<br>
-			//timer.addEventListener(TimerEvent.TIMER, tick);<br>
-			//timer.start();<br>
-			<br>
-			tick(null);<br>
-		}<br>
-		<br>
-		function tick(event) {<br>
-			push.writeUTFBytes("POST /push HTTP/1.1\r\n");<br>
-			push.writeUTFBytes("Host: " + host + "\r\n");<br>
-				<br>
-			if(first) {<br>
-				push.writeUTFBytes("Head: less\r\n"); // tells rupy to not send any headers<br>
-				first = false;<br>
-			}<br>
-				<br>
-			push.writeUTFBytes("\r\n");<br>
-			push.writeUTFBytes("name=two&amp;message=" + id++);<br>
-			push.flush();<br>
-		}<br>
-<br>
-		function push_data(event) {<br>
-			var message = push.readUTFBytes(event.bytesLoaded);<br>
-			//output.appendText(message + "\n"); // HTTP/1.1 200 OK<br>
-			if(id &lt;= length) {<br>
-				tick(null);<br>
-			}<br>
-			else {<br>
-				var latency = int((new Date().getTime() - start) / length);<br>
-				output.appendText("avg. packet latency " + latency + " ms.\n");<br>
-				output.scrollV+=10000;<br>
-			}<br>
-		}<br>
-		<br>
-		/* here we need to split on \n <br>
-		 * or binary fixed length<br>
-		 */<br>
-		function pull_data(event) {<br>
-			var message = pull.readUTFBytes(event.bytesLoaded);<br>
-			var array = message.split("\r\n");<br>
-			for(var i = 1; i &lt; array.length; i += 2) {<br>
-				output.appendText(array[i]);<br>
-				output.scrollV+=10000;<br>
-			}<br>
-		}<br>
-<br>
-		function error(event) {<br>
-			output.appendText(event + "\n");<br>
-		}<br>
-	}<br>
-}<br>
+﻿package {
+	import flash.display.*;
+	import flash.system.*;
+	import flash.errors.*;
+	import flash.events.*;
+	import flash.utils.*;
+	import flash.text.*;
+	import flash.net.*;
+
+	public class stream extends flash.display.MovieClip {
+		var host = "talk.rupy.se";
+		var port = 80;
+		var pull, push; // sockets
+		var id = 1;
+		var output;
+		var first = true;
+		var length = 120;
+		var sleep = 20;
+		var start;
+		
+		public function stream() {
+			output = new TextField();
+			output.width = 400;
+			output.height = 400;
+			output.multiline = true;
+			
+			addChild(output);
+			
+			output.appendText("security...");
+
+			pull = socket(pull_data, pull_connect);
+		}
+
+		function socket(data, connect):Socket {
+			try {
+				var socket = new Socket();
+				socket.addEventListener(IOErrorEvent.IO_ERROR, error);
+				socket.addEventListener(SecurityErrorEvent.SECURITY_ERROR, error);
+				socket.addEventListener(ProgressEvent.SOCKET_DATA, data); 
+				socket.addEventListener(Event.CONNECT, connect);
+				socket.connect(host, port);
+				return socket;
+			} catch(error) {
+				output.appendText(error + "\n");
+			}
+			
+			return null;
+		}
+
+		function pull_connect(event) {
+			output.appendText(" done \n");
+			
+			start = new Date().getTime();
+			
+			pull.writeUTFBytes("GET /pull?name=one HTTP/1.1\r\n");
+			pull.writeUTFBytes("Host: " + host + "\r\n");
+			pull.writeUTFBytes("Head: less\r\n"); // enables TCP no delay
+			pull.writeUTFBytes("\r\n");
+			pull.flush();
+			
+			push = socket(push_data, push_connect);
+		}
+
+		function push_connect(event) {
+			//var timer = new Timer(sleep, length);
+			//timer.addEventListener(TimerEvent.TIMER, tick);
+			//timer.start();
+			
+			tick(null);
+		}
+		
+		function tick(event) {
+			push.writeUTFBytes("POST /push HTTP/1.1\r\n");
+			push.writeUTFBytes("Host: " + host + "\r\n");
+				
+			if(first) {
+				push.writeUTFBytes("Head: less\r\n"); // tells rupy to not send any headers
+				first = false;
+			}
+				
+			push.writeUTFBytes("\r\n");
+			push.writeUTFBytes("name=two&message=" + id++);
+			push.flush();
+		}
+
+		function push_data(event) {
+			var message = push.readUTFBytes(event.bytesLoaded);
+			//output.appendText(message + "\n"); // HTTP/1.1 200 OK
+			if(id <= length) {
+				tick(null);
+			}
+			else {
+				var latency = int((new Date().getTime() - start) / length);
+				output.appendText("avg. packet latency " + latency + " ms.\n");
+				output.scrollV+=10000;
+			}
+		}
+		
+		/* here we need to split on \n 
+		 * or binary fixed length
+		 */
+		function pull_data(event) {
+			var message = pull.readUTFBytes(event.bytesLoaded);
+			var array = message.split("\r\n");
+			for(var i = 1; i < array.length; i += 2) {
+				output.appendText(array[i]);
+				output.scrollV+=10000;
+			}
+		}
+
+		function error(event) {
+			output.appendText(event + "\n");
+		}
+	}
+}
 ```
 
 Tutorial:<br>
