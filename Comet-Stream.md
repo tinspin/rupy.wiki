@@ -38,8 +38,8 @@ be trying it at the same time.</blockquote>
 received, so hold down F5 in <i>two</i> for a while.</blockquote>
 
 This code allows you to send and receive dynamic chunks with C#:<br>
-
-<pre><code>
+<br>
+```
 //using UnityEngine; // policy
 using System;
 using System.Net;
@@ -182,11 +182,12 @@ public class Fuse {
 		}
 	}
 }
-</pre></code>
+```
 
 This code allows you to receive dynamic chunks with flash:<br>
 <br>
-<pre><code>package {<br>
+```
+package {<br>
 	import flash.display.*;<br>
 	import flash.system.*;<br>
 	import flash.errors.*;<br>
@@ -301,7 +302,7 @@ This code allows you to receive dynamic chunks with flash:<br>
 		}<br>
 	}<br>
 }<br>
-</code></pre>
+```
 
 Tutorial:<br>
 <br>
