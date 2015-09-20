@@ -282,7 +282,6 @@ This code allows you to receive dynamic chunks with flash:
 }
 ```
 Tutorial:<br>
-<br>
 <ul><li>Create 2 new files:<br>
 <ol><li><i>ActionScript</i> - Paste the code above into it and save it as stream.as.<br>
 </li><li><i>Flash (AS 3.0)</i> - Edit the Class to 'stream' in the PROPERTIES PUBLISH pane on the right, save in the same folder.<br>
