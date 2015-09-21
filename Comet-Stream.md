@@ -43,6 +43,7 @@ This code allows you to receive dynamic chunks with C#:
 using System;
 using System.Net;
 using System.Net.Sockets;
+using System.Collections.Generic;
 using System.Threading;
 using System.Text;
 
@@ -51,11 +52,11 @@ using System.Text;
  * For usage scroll down to main() method.
  */
 public class Stream {
-	public String host = "talk.rupy.se";
+	public string host = "talk.rupy.se";
 	public int port = 80;
 	
+	private List<string> queue;
 	private Socket pull, push;
-	private Async async;
 	
 	private class State {
 		public Socket socket = null;
@@ -63,20 +64,16 @@ public class Stream {
 		public byte[] data = new byte[size];
 	}
 
-	public interface Async {
-		void Receive(String message);
-	}
+	public Stream(String name) {
+		queue = new List<string>();
 
-	public Stream(String name, Async async) {
 		bool policy = true;
 		
 		//policy = Security.PrefetchSocketPolicy(host, port); // policy
 		
 		if(!policy)
 			throw new Exception("Policy (" + host + ":" + port + ") failed.");
-			
-		this.async = async;
-		
+
 		IPAddress address = Dns.Resolve(host).AddressList[0];
 		IPEndPoint remote = new IPEndPoint(address, port);
 		
@@ -90,29 +87,40 @@ public class Stream {
 				    + "Host: " + host + "\r\n"
 					+ "Head: less\r\n\r\n"; // enables TCP no delay
 					
-		int sent = pull.Send(Encoding.ASCII.GetBytes(data));
+		pull.Send(Encoding.ASCII.GetBytes(data));
 		
 		State state = new State();
 		state.socket = pull;
 		
-		pull.BeginReceive(state.data, 0, State.size, 0, new AsyncCallback(callback), state);
+		pull.BeginReceive(state.data, 0, State.size, 0, new AsyncCallback(Callback), state);
 	}
 	
-	/*
-	 * Not thread safe, only call from one thread.
-	 */
-	public void send(String message) {
+	public void Send(String message) {
 		byte[] data = new byte[64];
 		String text = "POST /push HTTP/1.1\r\n"
 				    + "Host: " + host + "\r\n"
 					+ "Head: less\r\n\r\n" // enables TCP no delay
 					+ message;
 		
-		int sent = push.Send(Encoding.ASCII.GetBytes(text));
-		int read = push.Receive(data);
+		push.Send(Encoding.ASCII.GetBytes(text));
+		push.Receive(data);
 	}
 	
-	private void callback(IAsyncResult ar) {
+	public string Receive() {
+		if(queue.Count > 0) {
+			try {
+				string message = queue[0];
+				queue.RemoveAt(0);
+				return message;
+			} catch (Exception e) {
+				Console.WriteLine(e.ToString());
+			}
+		}
+		
+		return null;
+	}
+	
+	private void Callback(IAsyncResult ar) {
 		try {
 			State state = (State) ar.AsyncState;
 			int read = state.socket.EndReceive(ar);
@@ -132,35 +140,50 @@ public class Stream {
 
 					for(int i = 0; i < messages.Length; i++) {
 						if(messages[i].Length > 0) {
-							this.async.Receive(messages[i]);
+							queue.Add(messages[i]);
 						}
 					}
 				}
 				
-				state.socket.BeginReceive(state.data, 0, State.size, 0, new AsyncCallback(callback), state);
+				state.socket.BeginReceive(state.data, 0, State.size, 0, new AsyncCallback(Callback), state);
 			}
 		} catch (Exception e) {
 			Console.WriteLine(e.ToString());
 		}
 	}
 	
-	// ------------- USAGE -------------
+	// ------------- EXAMPLE USAGE -------------
 	
 	public static void Main() {
-		Stream stream = new Stream("one", new Receiver());
+		Stream stream = new Stream("one");
+		
+		// this should be replaced with MonoBehaviour.Update
+		Alpha alpha = new Alpha(stream);
+		Thread thread = new Thread(new ThreadStart(alpha.Beta));
+		thread.Start();
 		
 		for(int i = 0; i < 10; i++) {
 			Thread.Sleep(2000);
-			stream.send("name=two&message=hello");
-		}
-	}
-	
-	public class Receiver : Async {
-		void Async.Receive(String message) {
-			System.Console.WriteLine("Receive: " + message);
+			stream.Send("name=two&message=hello");
 		}
 	}
 }
+
+// this should be replaced with MonoBehaviour.Update
+
+public class Alpha {
+	private Stream stream;
+	public Alpha(Stream stream) { this.stream = stream; }
+	public void Beta() {
+		while(true) {
+			string received = stream.Receive();
+			
+			if(received != null) {
+				Console.WriteLine("Received: " + received + ".");
+			}
+		}
+	}
+};
 ```
 
 This code allows you to receive dynamic chunks with flash:
