@@ -106,14 +106,16 @@ public class Stream {
 		push.Receive(data);
 	}
 	
-	public string Receive() {
+	public string[] Receive() {
 		lock(queue) {
 			if(queue.Count > 0) {
-				try {
-					return queue.Dequeue();
-				} catch (Exception e) {
-					Console.WriteLine(e.ToString());
+				string[] messages = new string[queue.Count];
+				
+				for(int i = 0; i < messages.Length; i++) {
+					messages[i] = queue.Dequeue();
 				}
+				
+				return messages;
 			}
 		}
 		
@@ -178,11 +180,12 @@ public class Alpha {
 	public Alpha(Stream stream) { this.stream = stream; }
 	public void Beta() {
 		while(true) {
-			string received = stream.Receive();
+			string[] received = stream.Receive();
 			
-			while(received != null) {
-				Console.WriteLine("Received: " + received + ".");
-				received = stream.Receive();
+			if(received != null) {
+				for(int i = 0; i < received.Length; i++) {
+					Console.WriteLine("Received: " + received[i] + ".");
+				}
 			}
 		}
 	}
