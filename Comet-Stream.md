@@ -55,7 +55,7 @@ public class Stream {
 	public string host = "talk.rupy.se";
 	public int port = 80;
 	
-	private List<string> queue;
+	private Queue<string> queue;
 	private Socket pull, push;
 	
 	private class State {
@@ -65,7 +65,7 @@ public class Stream {
 	}
 
 	public Stream(String name) {
-		queue = new List<string>();
+		queue = new Queue<string>();
 
 		bool policy = true;
 		
@@ -107,13 +107,13 @@ public class Stream {
 	}
 	
 	public string Receive() {
-		if(queue.Count > 0) {
-			try {
-				string message = queue[0];
-				queue.RemoveAt(0);
-				return message;
-			} catch (Exception e) {
-				Console.WriteLine(e.ToString());
+		lock(queue) {
+			if(queue.Count > 0) {
+				try {
+					return queue.Dequeue();
+				} catch (Exception e) {
+					Console.WriteLine(e.ToString());
+				}
 			}
 		}
 		
@@ -138,9 +138,11 @@ public class Stream {
 
 					String[] messages = split[1].Split('\n');
 
-					for(int i = 0; i < messages.Length; i++) {
-						if(messages[i].Length > 0) {
-							queue.Add(messages[i]);
+					lock(queue) {
+						for(int i = 0; i < messages.Length; i++) {
+							if(messages[i].Length > 0) {
+								queue.Enqueue(messages[i]);
+							}
 						}
 					}
 				}
@@ -178,8 +180,9 @@ public class Alpha {
 		while(true) {
 			string received = stream.Receive();
 			
-			if(received != null) {
+			while(received != null) {
 				Console.WriteLine("Received: " + received + ".");
+				received = stream.Receive();
 			}
 		}
 	}
