@@ -131,7 +131,7 @@ public class Stream {
 				String text = Encoding.ASCII.GetString(state.data, 0, read);
 				String[] split = text.Split(new string[] { "\r\n" }, StringSplitOptions.None);
 
-				if(!split[0].StartsWith("HTTP")) {//Convert.ToUInt32(hex, 16)
+				if(!split[0].StartsWith("HTTP")) {
 					String[] messages = split[1].Split('\n');
 
 					lock(queue) {
