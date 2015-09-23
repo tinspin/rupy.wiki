@@ -1,3 +1,5 @@
+<font color='red'><b><i>NEW</i></b></font> [Fuse](https://github.com/tinspin/fuse) is an example of ROOT on rupy.
+
 <font color='red'><b><i>NEW</i></b></font> [BTCX Merchant](http://bt.cx/merchant) is an example of ROOT on rupy.
 
 This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
