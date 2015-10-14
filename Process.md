@@ -29,7 +29,7 @@
   1. Synchronization of unique ids between services is either random, local or remote (and transported over push or pull):
     * Random means you have large enough ids for collisions to be  infinitely rare, this is decentralized. (Bitcoin)
     * Local means your service owns it's ids, is polled by or sends them to another service:
-      This is distributed but brittle (requires rigorous security), the remote service will have to store id "namespaces".
+      This is distributed, the remote service will have to store id "namespaces". (host.rupy.se)
     * Remote means your service requests or gets sent the unique id from another service:
       This is centralized and monolithic (simpler to fortify, but a breach is fatal), allows for one unique id across a larger network of services.
 
