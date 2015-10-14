@@ -26,6 +26,11 @@
     * Relations; use a graph.
     * Full text search; combine the [two](http://root.rupy.se/node/data/text/full%20text%20search)!
   1. Your persistence should use HTTP.
+  1. Synchronization of data between services is either push or pull:
+    * Push means your service is polled by another service to retrieve your unique id.
+      - This is decentralized and secure, but the polling service will have to store id "namespaces".
+    * Pull means your service requests the unique id from another service.
+      - This is centralized and insecure, but allows for one unique id across a larger network of services.
 
 ### 4. Develop ###
 
