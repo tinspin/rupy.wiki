@@ -28,9 +28,9 @@
   1. Your persistence should use HTTP.
   1. Synchronization of unique ids between services is either push or pull:
     * Push means your service is polled by another service to retrieve your unique id.
-      - This is decentralized but brittle (requires security standard), the polling service will have to store id "namespaces".
+      This is decentralized but brittle (requires security standard), the polling service will have to store id "namespaces".
     * Pull means your service requests the unique id from another service.
-      - This is centralized and monolithic (simpler to fortify but a breach is fatal), allows for one unique id across a larger network of services.
+      This is centralized and monolithic (simpler to fortify but a breach is fatal), allows for one unique id across a larger network of services.
 
 ### 4. Develop ###
 
