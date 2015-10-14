@@ -27,12 +27,12 @@
     * Full text search; combine the [two](http://root.rupy.se/node/data/text/full%20text%20search)!
   1. Your persistence should use HTTP.
   1. Synchronization of unique ids between services is either random, local or remote:
-    * Random means you have large enough unique ids for collisions to be infinitely rare:<br>
-      This is _decentralized_. (Bitcoin)
-    * Local means your service owns and distributes it's unique ids:<br>
-      This is _distributed_, the remote service will have to store id "namespaces". (host.rupy.se)
-    * Remote means your service gets the unique id from another service:<br>
-      This is _centralized_, allows for one unique id across a larger network of services.
+    * Random means you have large enough unique ids for collisions to be infinitely rare:
+      This is _**decentralized**_. (Bitcoin)
+    * Local means your service owns and distributes it's unique ids:
+      This is _**distributed**_, the remote service will have to store id "namespaces". (host.rupy.se)
+    * Remote means your service gets the unique id from another service:
+      This is _**centralized**_, allows for one unique id across a larger network of services.
 
 ### 4. Develop ###
 
