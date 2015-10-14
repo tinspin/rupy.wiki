@@ -26,10 +26,10 @@
     * Relations; use a graph.
     * Full text search; combine the [two](http://root.rupy.se/node/data/text/full%20text%20search)!
   1. Your persistence should use HTTP.
-  1. Synchronization of unique ids between services is either push or pull:
-    * Push means your service is polled by another service to retrieve your unique id.
+  1. Synchronization of unique ids between services is either local or remote (and push or pull):
+    * Local means your service owns its ids, is polled by or sends them to another service:
       This is decentralized but brittle (requires security standard), the polling service will have to store id "namespaces".
-    * Pull means your service requests the unique id from another service.
+    * Remote means your service requests or gets sent the unique id from another service:
       This is centralized and monolithic (simpler to fortify but a breach is fatal), allows for one unique id across a larger network of services.
 
 ### 4. Develop ###
