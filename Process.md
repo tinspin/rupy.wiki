@@ -54,7 +54,7 @@ _This is simply a living method for all type of creative workers aimed at elimin
     * If you have more than _test_ and _live_ you are over engineering.
     * On same server provider.
     * Port 80 only.
-  1. Increase socket memory if you [serve large files](https://github.com/tinspin/rupy/wiki/Large-Files).
+  1. Use NIO and increase socket memory if you [serve large files](https://github.com/tinspin/rupy/wiki/Large-Files).
   1. If it makes economical sense to use Akamai your software is probably bad.
   1. DNS Roundrobin across backbones allows for 100% uptime. But this requires a new kind of real-time distributed [persistence](https://github.com/tinspin/rupy/wiki/Storage).
   1. Install, configure, [monitor](http://monitor.rupy.se) and notify yourself; even the hardcore [stuff](http://one.rupy.se/panel).
