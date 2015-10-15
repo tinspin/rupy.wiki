@@ -1,6 +1,6 @@
 ![](https://pbs.twimg.com/media/CMyiLuKUwAA6l-V.jpg)
 
-_This is simply a living method for all type of creative workers aimed at eliminating latency._
+_This is simply a living method for all internet workers aimed at eliminating latency._
 
 ### 1. Guide ###
 
