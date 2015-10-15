@@ -39,7 +39,7 @@ _This is simply a living method for all type of creative workers aimed at elimin
 ### 4. Develop ###
 
   1. Each module describes it's own use: f.ex. if you browse to [/login](http://sprout.rupy.se/login) you should be able to login! ([model](http://rupy.se/sprout/se/rupy/sprout/Node.html), [view](https://github.com/tinspin/sprout/blob/master/res/jar/login.html) and [controller](https://github.com/tinspin/sprout/blob/master/src/se/rupy/sprout/User.java#L207))
-  1. Use async for:
+  1. Use NIO async for:
     * Server [response](https://github.com/tinspin/rupy/wiki/Async-Response); if you have high iowait or realtime services.
     * Client [requests](https://github.com/tinspin/rupy/blob/master/src/se/rupy/http/Async.java); if you can concurrently build the response to reduce latency.
     * For top performance and speed [FUSE](https://github.com/tinspin/rupy/wiki/Fuse) both.
@@ -54,7 +54,7 @@ _This is simply a living method for all type of creative workers aimed at elimin
     * If you have more than _test_ and _live_ you are over engineering.
     * On same server provider.
     * Port 80 only.
-  1. Use NIO and increase socket memory if you [serve large files](https://github.com/tinspin/rupy/wiki/Large-Files).
+  1. Increase socket memory if you [serve large files](https://github.com/tinspin/rupy/wiki/Large-Files).
   1. If it makes economical sense to use Akamai your software is probably bad.
   1. DNS Roundrobin across backbones allows for 100% uptime. But this requires a new kind of real-time distributed [persistence](https://github.com/tinspin/rupy/wiki/Storage).
   1. Install, configure, [monitor](http://monitor.rupy.se) and notify yourself; even the hardcore [stuff](http://one.rupy.se/panel).
