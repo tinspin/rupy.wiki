@@ -1,5 +1,7 @@
 ![](https://pbs.twimg.com/media/CMyiLuKUwAA6l-V.jpg)
 
+_This is simply a living method for all type of creative workers aimed at eliminating latency._
+
 ### 1. Guide ###
 
   1. **µSOA<sup>1</sup>**: _One developer per microservice.**<sup>2</sup>**_ HTTP is the only interface between _everything_.
