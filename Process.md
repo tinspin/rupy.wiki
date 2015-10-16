@@ -44,7 +44,7 @@ _This is simply a living method for all internet workers aimed at eliminating la
     * Client [requests](https://github.com/tinspin/rupy/blob/master/src/se/rupy/http/Async.java); if you can concurrently build the response to reduce latency.
     * For top performance and speed [FUSE](https://github.com/tinspin/rupy/wiki/Fuse) both.
   1. Use the same development keyboard and OS everywhere.
-  1. Use JavaScript injection for modularity, over; chunked response, CORS-XHR or even XSS (careful with the cookies though).
+  1. Use JavaScript for modularity, over; chunked body response, CORS-XHR or even XSS (careful with the cookies though).
   1. Use SVG, they work in every browser now!
 
 
