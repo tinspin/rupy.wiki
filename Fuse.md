@@ -73,7 +73,7 @@ Another use case for this is our cluster database [ROOT](https://github.com/tins
 This [example](http://root.rupy.se/fuse) fuses data <font color='5CCD5C'><code>asyn</code></font> from multiple servers to your browser ASAP on a raspberry pi with zero thread <font color='red'><code>IO-wait</code></font>:
 ```
 // TODO: Improve latch.
-public static class Fuse extends Service {
+public class Fuse extends Service {
 	public String path() { return "/fuse"; }
 
 	public void filter(final Event event) throws Event, Exception {
