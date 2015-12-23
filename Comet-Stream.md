@@ -1,4 +1,4 @@
-<font color='red'><b><i>NEW</i></b></font> [Fuse](https://github.com/tinspin/fuse) is an example of Comet Stream multiplayer with Unity on rupy.
+<font color='red'><b><i>NEW</i></b></font> [Fuse](https://github.com/tinspin/fuse) is an example of Comet Stream multiplayer with Unity/HTML5 on rupy.
 
 <font color='red'><b><i>NEW</i></b></font> [Aeon Alpha](http://aeonalpha.com) is an example of Comet Stream on rupy.
 
