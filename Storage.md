@@ -13,7 +13,7 @@ On the other hand modern file systems can now index (ext4) and async is becoming
 
 ROOT takes a little bit from all NoSQL databases: document, key-value and graph; It's basically a key-value (_node_) store (Base58-JSON) with indexing (_sort_) on custom fields (including full word search) in the JSON and graph relationships between the nodes, both simple (_link_) and multiple (_meta_).
 
-The JSON objects and indexes are stored as a plain file (symbolic hard link). The relations and full text search are just binary files with lists of longs (the hashed Base58 key). Simple, powerful and in line with both _Moore's_ and _Murphy's_ laws.
+The JSON objects and indexes are stored as a plain file (symbolic hard link). The simple relations and full text search are just binary files with lists of longs (the hashed Base58 key). The multiple relations are nested folders and files which allows for both cross reference data and tree structures. Powerful and in line with both _Moore's_ and _Murphy's_ laws.
 
 <font color='red'>_Try the current version:</font> [root.rupy.se](http://root.rupy.se)_
 
