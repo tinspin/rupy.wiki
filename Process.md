@@ -26,7 +26,7 @@ _This is simply a living method for all internet workers aimed at eliminating la
   1. If you need:
     * Index; use the file system.
     * Relations; use a graph (link & meta).
-    * Full text search; combine the [two](http://root.rupy.se/node/data/text/full%20text%20search)!
+    * Full word search; combine the [two](http://root.rupy.se/node/data/text/full%20text%20search)!
   1. Your persistence should use HTTP.
   1. Synchronization of unique ids between services is either random, local or remote:
     * Random means you have large enough unique ids for collisions to be infinitely rare:
