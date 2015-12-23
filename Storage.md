@@ -11,7 +11,7 @@ Ordinary databases are not secure or redundant in a distributed cluster environm
 
 On the other hand modern file systems can now index (ext4) and async is becoming common place; See the entry on [FUSE](https://github.com/tinspin/rupy/wiki/Fuse) to learn more on how you can scale any [µSOA](https://github.com/tinspin/rupy/wiki/Process) cluster with async HTTP.
 
-ROOT takes a little bit from all NoSQL databases: document, key-value and graph; It's basically a key-value (**_node_**) store (Base58-JSON) with indexing (**_sort_**) on custom fields (including full word search) in the JSON and graph relationships between the nodes, both simple (**_link_**) and multiple (**_meta_**).
+ROOT takes a little bit from all NoSQL databases: document, key-value and graph; It's basically a key-value (**_node_**) store (Base58-JSON) with indexing (**_sort_**) on custom fields (including full word search) and graph relationships between the nodes, both simple (**_link_**) and multiple (**_meta_**).
 
 The JSON objects are stored as a plain file (symbolic hard link for indexes). The simple relations and full word search are just binary files with lists of longs (the hashed Base58 key). The multiple relations are nested folders and files with plain JSON which allows for both cross reference data and tree structures.
 
