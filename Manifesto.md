@@ -8,7 +8,7 @@
 
 **Agility**
 
-> _You won't need to restart Rupy every time you edit a Service (the equivalent of Servlets), there's no servlet context to be reloaded and your session state will be kept out of the box; without "out of memory" issues. This is specially welcomed when you design dynamic GUIs with Ajax and JSON since you don't have to login **again** every time you redeploy._
+> _You won't need to restart Rupy every time you edit a Service (the equivalent of Servlets), there's no servlet context to be reloaded and your session state will be kept out of the box; without "out of memory" issues. This is specially welcomed when you design dynamic GUIs with Ajax and JSON since you don't have to login **again** every time you redeploy remotely, which is the only way you can deploy if you use micro services, or build anything useful really._
 
 > With rupy you can remote [hot-replace](https://github.com/tinspin/rupy/wiki/Deployment) a major refactoring, without _any_ kind of interruption for your end users and _directly_ from your development station to the dev, staging or live environment cluster.
 
