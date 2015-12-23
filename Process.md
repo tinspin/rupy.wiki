@@ -25,7 +25,7 @@ _This is simply a living method for all internet workers aimed at eliminating la
   1. If [persistence](https://github.com/tinspin/rupy/wiki/Storage) can be a file, make it a file.
   1. If you need:
     * Index; use the file system.
-    * Relations; use a graph.
+    * Relations; use a graph (link & meta).
     * Full text search; combine the [two](http://root.rupy.se/node/data/text/full%20text%20search)!
   1. Your persistence should use HTTP.
   1. Synchronization of unique ids between services is either random, local or remote:
