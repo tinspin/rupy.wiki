@@ -29,7 +29,7 @@ TODO:
   1. ~~pagination in lists~~
   1. ~~add multiple relations~~
   1. optimize full text search
-  1. _drop node_ & _tear meta_
+  1. _drop node_ & ~~_tear meta_~~
 
 Source: [User](http://root.rupy.se/code?path=/User.java), [Root](http://root.rupy.se/code?path=/Root.java)
 
