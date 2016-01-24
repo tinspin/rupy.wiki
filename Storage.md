@@ -15,7 +15,7 @@ ROOT takes a little bit from all NoSQL databases: document, key-value and graph;
 
 The JSON objects are stored as a plain file (symbolic hard link for indexes). The simple relations and full word search are just binary files with lists of longs (the hashed Base58 key). The multiple relations are nested folders and files with plain JSON; which allows for both cross reference data and tree structures.
 
-Powerful and in line with both _Moore's_ and _Murphy's_ laws.
+Simple and powerful; in line with both _Moore's_ and _Murphy's_ laws.
 
 <font color='red'>_Try the current version:</font> [root.rupy.se](http://root.rupy.se)_
 
