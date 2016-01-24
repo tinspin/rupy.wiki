@@ -64,13 +64,13 @@ Async.Work node = new Async.Work(event) {
 						// ouch
 					}
 
-					event.reply().wakeup();
+					event.reply().wakeup(true);
 				}
 
 				public void fail(String host, Exception e) throws Exception {
 					e.printStackTrace();
 					event.query().put("fail", e.toString() + "[" + local + "]");
-					event.reply().wakeup();
+					event.reply().wakeup(true);
 				}
 			};
 
