@@ -4,7 +4,7 @@
 
 Rupy is <a href="http://www.reactivemanifesto.org">Reactive</a>.
 
-"I still fervently believe that the only way to make software 
+"I still fervently believe that the only way to make software <br>
 secure, reliable, and fast is to make it small. Fight Features." - Andrew S. Tanenbaum
 
 The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a>, latest javadoc here: <a href='http://rupy.se/doc'>doc</a>.<br>
