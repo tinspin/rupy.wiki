@@ -32,7 +32,7 @@ dynamic data.<br>
 <br>
 Tested with siege, rupy performs ~1.000 messages per second <br>
 on a raspberry pi 1 (try the competition for that). If you want a real- <br>
-world example of rupy in action head over to <a href='http://sprout.googlecode.com'>sprout</a>; a simple <br>
+world example of rupy in action head over to <a href='https://github.com/tinspin/sprout'>sprout</a>; a simple <br>
 blogger.<br>
 <br>
 <table><thead><th> <i>Features</i>           </th><th> <i>Status Codes</i>            </th><th> <i>Headers</i>       </th></thead><tbody>
