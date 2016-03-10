@@ -1,6 +1,6 @@
 ![](https://pbs.twimg.com/media/CMyiLuKUwAA6l-V.jpg)
 
-_This is simply a living method for all internet workers aimed at eliminating latency in production._
+_This is simply a living method for DIY programmers aimed at eliminating latency in production._
 
 ### 1. Guide ###
 
