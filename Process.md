@@ -52,7 +52,7 @@ _This is simply a living method for all internet workers aimed at eliminating la
 
   1. Two subdomains per service.
     * If you have more than _test_ and _live_ you are over engineering.
-    * On same server provider.
+    * On same machines (virtual hosts).
     * Port 80 only.
   1. Increase socket memory if you [serve large files](https://github.com/tinspin/rupy/wiki/Large-Files).
   1. If it makes economical sense to use Akamai your software is probably bad.
