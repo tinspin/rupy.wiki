@@ -19,7 +19,7 @@ The message energy performance per second of the test included above:<br>
 <tr><td>RPi 2</td><td>200%</td><td>2.000</td><td>4.500</td><td>6.500</td><td>/ </td><td>1.5 </td><td>= </td><td><font color='red'><i>4.333</i></font></td></tr>
 <tr><td>RPi</td><td>100%</td><td>300</td><td>700</td><td>1.000</td><td>/ </td><td>2 </td><td>= </td><td>500</td></tr></tbody></table>
 
-* With same small heatsink, no case.
+`*` With same small heatsink, no case.
 
 You can try it quickly by going to this flash demo:<br>
 <br>
