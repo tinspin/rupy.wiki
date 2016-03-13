@@ -12,10 +12,6 @@ The message energy price performance per second of the test included above:
 
 <i>This table is biased on the fact that most energy is lost on idle CPUs.</i>
 
-<i>With the OPi 1, Intel is done on the server side, because the idle power of 1x 3770S can idle power 20x OPi 1; which can deliver >500.000 messages per second at the same 65W TDP, which the 3770S will never be able to match.</i>
-
-<i>Peak oil and Moore's violation can be helped with distributed low energy computing.</i>
-
 <table><thead><th>CPU (cores)</th><th>load</th><th>m./s</th><th>watt</th><th>m./j</th><th>$</th><th>m./j/$</th><th>t.*</th></thead><tbody>
 <tr><td>3770S (4)</td><td>0%</td><td>13.000</td><td>20</td><td>650</td><td>500</td><td>1.3</td></tr>
 <tr><td>4010U (2)</td><td>7.5%</td><td>9.000</td><td>10</td><td>900</td><td>400</td><td>2.25</td></tr>
@@ -27,6 +23,9 @@ The message energy price performance per second of the test included above:
 
 `*` With same small heatsink, no case.
 
+<i>With the OPi 1, Intel is done on the server side, because the idle power of 1x 3770S can idle power 20x OPi 1; which can deliver >500.000 messages per second at the same 65W TDP at half the purchase price.</i>
+
+<i>Peak oil and Moore's violation can be helped with distributed low energy computing.</i>
 You can try it quickly by going to this flash demo:
 
 <blockquote>Flash: <a href='http://talk.rupy.se/stream.html'>stream</a> (see code below) (server is in Helsingborg, Sweden)</blockquote>
