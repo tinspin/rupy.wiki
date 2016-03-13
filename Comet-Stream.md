@@ -15,7 +15,7 @@ The message energy price performance per second of the test included above:<br>
 <tr><td>4010U</td><td>7.5%</td><td>9.000</td><td>10</td><td>900</td><td>400</td><td>2.25</td></tr>
 <tr><td>D510MO</td><td>50%</td><td>9.000</td><td>15</td><td>600</td><td>400</td><td>1.5</td></tr>
 <tr><td>OPi 1</td><td>200%</td><td>13.000</td><td>2.5 </td><td><font color='red'><i>5.200</i></font></td><td>10</td><td><b>520</b></td><td>70C</td></tr>
-<tr><td>RPi 3</td><td>130%</td><td>13.000</td><td>2 </td><td><font color='red'><b><i>6.500</i></b></font></td><td>40</td><td>162.5</td><td>60C</td></tr>
+<tr><td>RPi 3</td><td>130%</td><td>13.000</td><td>2 </td><td><font color='red'><b><i>6.500</i></b></font></td><td>60</td><td>108.3</td><td>60C</td></tr>
 <tr><td>RPi 2</td><td>200%</td><td>6.500</td><td>1.5 </td><td><font color='red'><i>4.333</i></font></td><td>30</td><td>216.6</td></tr>
 <tr><td>RPi 1</td><td>100%</td><td>1.000</td><td>2 </td><td>500</td><td>10</td><td>100</td></tr></tbody></table>
 
