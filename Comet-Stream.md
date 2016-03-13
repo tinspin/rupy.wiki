@@ -25,7 +25,6 @@ The message energy price performance per second of the test included above:
 
 <i>With the OPi 1, Intel is done on the server side, because the idle power of 1x 3770S can idle power 20x OPi 1; which can deliver >500.000 messages per second at the same 65W TDP at half the purchase price.</i>
 
-<i>Peak oil and Moore's violation can be helped with distributed low energy computing.</i>
 You can try it quickly by going to this flash demo:
 
 <blockquote>Flash: <a href='http://talk.rupy.se/stream.html'>stream</a> (see code below) (server is in Helsingborg, Sweden)</blockquote>
