@@ -8,7 +8,7 @@ As RFC I supply this reference implementation.
 
 **Termination is now \n for this text based implementation.**
 
-The message energy performance per second of the test included above:<br>
+The message energy price performance per second of the test included above:<br>
 
 <table><thead><th>CPU</th><th>usage</th><th>m./s</th><th>watt</th><th>m./j</th><th>$</th><th>m./j/$</th><th>temp.*</th></thead><tbody>
 <tr><td>3770S</td><td>0%</td><td>13.000</td><td>20</td><td>650</td><td>500</td><td>1.3</td></tr>
