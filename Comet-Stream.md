@@ -10,7 +10,7 @@ As RFC I supply this reference implementation.
 
 The message energy price performance per second of the test included above:
 
-<i>This table is biased on the fact that most energy is wasted on idle CPUs.</i>
+<i>This table is biased on the fact that most energy is lost on idle CPUs.</i>
 
 <table><thead><th>CPU (cores)</th><th>load</th><th>m./s</th><th>watt</th><th>m./j</th><th>$</th><th>m./j/$</th><th>t.*</th></thead><tbody>
 <tr><td>3770S (4)</td><td>0%</td><td>13.000</td><td>20</td><td>650</td><td>500</td><td>1.3</td></tr>
