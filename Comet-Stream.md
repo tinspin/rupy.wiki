@@ -10,14 +10,14 @@ As RFC I supply this reference implementation.
 
 The message energy price performance per second of the test included above:<br>
 
-<table><thead><th>CPU</th><th>load</th><th>m./s</th><th>watt</th><th>m./j</th><th>$</th><th>m./j/$</th><th>temp.*</th></thead><tbody>
-<tr><td>3770S</td><td>0%</td><td>13.000</td><td>20</td><td>650</td><td>500</td><td>1.3</td></tr>
-<tr><td>4010U</td><td>7.5%</td><td>9.000</td><td>10</td><td>900</td><td>400</td><td>2.25</td></tr>
-<tr><td>D510MO</td><td>50%</td><td>9.000</td><td>15</td><td>600</td><td>400</td><td>1.5</td></tr>
-<tr><td>OPi 1</td><td>200%</td><td>13.000</td><td>2.5 </td><td><font color='red'><i>5.200</i></font></td><td>10</td><td><b>520</b></td><td>70C</td></tr>
-<tr><td>RPi 3</td><td>130%</td><td>13.000</td><td>2 </td><td><font color='red'><b><i>6.500</i></b></font></td><td>60</td><td>108.3</td><td>60C</td></tr>
-<tr><td>RPi 2</td><td>200%</td><td>6.500</td><td>1.5 </td><td><font color='red'><i>4.333</i></font></td><td>30</td><td>216.6</td></tr>
-<tr><td>RPi 1</td><td>100%</td><td>1.000</td><td>2 </td><td>500</td><td>10</td><td>100</td></tr></tbody></table>
+<table><thead><th>CPU (cores)</th><th>load</th><th>m./s</th><th>watt</th><th>m./j</th><th>$</th><th>m./j/$</th><th>temp.*</th></thead><tbody>
+<tr><td>3770S (4)</td><td>0%</td><td>13.000</td><td>20</td><td>650</td><td>500</td><td>1.3</td></tr>
+<tr><td>4010U (2)</td><td>7.5%</td><td>9.000</td><td>10</td><td>900</td><td>400</td><td>2.25</td></tr>
+<tr><td>D510MO (2)</td><td>50%</td><td>9.000</td><td>15</td><td>600</td><td>400</td><td>1.5</td></tr>
+<tr><td>OPi 1 (4)</td><td>200%</td><td>13.000</td><td>2.5 </td><td><font color='red'><i>5.200</i></font></td><td>10</td><td><b>520</b></td><td>70C</td></tr>
+<tr><td>RPi 3 (4)</td><td>130%</td><td>13.000</td><td>2 </td><td><font color='red'><b><i>6.500</i></b></font></td><td>60</td><td>108.3</td><td>60C</td></tr>
+<tr><td>RPi 2 (4)</td><td>200%</td><td>6.500</td><td>1.5 </td><td><font color='red'><i>4.333</i></font></td><td>30</td><td>216.6</td></tr>
+<tr><td>RPi 1 (1)</td><td>100%</td><td>1.000</td><td>2 </td><td>500</td><td>10</td><td>100</td></tr></tbody></table>
 
 `*` With same small heatsink, no case.
 
