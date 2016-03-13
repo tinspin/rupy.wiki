@@ -12,7 +12,7 @@ The message energy price performance per second of the test included above:
 
 <i>This table is biased on the fact that most energy is lost on idle CPUs.</i>
 
-<i>With the OPi 1, Intel is done on the server side, because the idle power of 1x 3770S can idle power 20x OPi 1; which can deliver >500.000 messages per second at the same 65W TDP, which the 3770S will never be able to match, not even with assembler. Now just imagine assembler on the ARM, Game Over.</i>
+<i>With the OPi 1, Intel is done on the server side, because the idle power of 1x 3770S can idle power 20x OPi 1; which can deliver >500.000 messages per second at the same 65W TDP, which the 3770S will never be able to match.</i>
 
 <i>Peak oil and Moore's violation can be helped with distributed low energy computing.</i>
 
