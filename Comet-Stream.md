@@ -23,8 +23,8 @@ The message energy price performance per second of the test included above:
 
 `*` With same small heatsink, no case.
 
-You can try it quickly by going to this flash demo:<br>
-<br>
+You can try it quickly by going to this flash demo:
+
 <blockquote>Flash: <a href='http://talk.rupy.se/stream.html'>stream</a> (see code below) (server is in Helsingborg, Sweden)</blockquote>
 
 Or right-clicking these two links and opening them <br>
