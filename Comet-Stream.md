@@ -10,7 +10,7 @@ As RFC I supply this reference implementation.
 
 The message energy price performance per second of the test included above:<br>
 
-<table><thead><th>CPU</th><th>usage</th><th>m./s</th><th>watt</th><th>m./j</th><th>$</th><th>m./j/$</th><th>temp.*</th></thead><tbody>
+<table><thead><th>CPU</th><th>load</th><th>m./s</th><th>watt</th><th>m./j</th><th>$</th><th>m./j/$</th><th>temp.*</th></thead><tbody>
 <tr><td>3770S</td><td>0%</td><td>13.000</td><td>20</td><td>650</td><td>500</td><td>1.3</td></tr>
 <tr><td>4010U</td><td>7.5%</td><td>9.000</td><td>10</td><td>900</td><td>400</td><td>2.25</td></tr>
 <tr><td>D510MO</td><td>50%</td><td>9.000</td><td>15</td><td>600</td><td>400</td><td>1.5</td></tr>
