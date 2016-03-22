@@ -164,7 +164,7 @@ public class Fuse extends Service {
 			else {
 				e.printStackTrace();
 				event.query().put("response", e.toString());
-				System.out.println("  " + name + " failure " + event.reply().wakeup());
+				System.out.println("  " + name + " failure " + event.reply().wakeup(true));
 			}
 		}
 	};
