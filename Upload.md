@@ -1,6 +1,4 @@
 ```
-package fuse;
-
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
@@ -109,7 +107,7 @@ public class Upload extends Service {
 				 */
 
 				Boundary bound = new Boundary();
-				bound.value = ("\r\n" + boundary).getBytes();
+				bound.value = ((item.type.equals("text/plain") ? "" : "\r\n") + boundary).getBytes();
 
 				byte[] data = new byte[SIZE];
 				int read = in.read(data);
