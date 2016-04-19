@@ -85,13 +85,7 @@ public class Upload extends Service {
 				 * create path and file
 				 */
 
-				ClassLoader loader = Thread.currentThread().getContextClassLoader();
-				String home = Root.home();
-				
-				if(loader instanceof Deploy.Archive) {
-					Deploy.Archive archive = (Deploy.Archive) loader;
-					home = "app/" + archive.host();
-				}
+				String home = "app/" + Root.host();
 				
 				java.io.File path = new java.io.File(home + "/" + item.path);
 
