@@ -117,7 +117,7 @@ public class Upload extends Service {
 						out.write(data, 0, bound.find(read, data, out));
 					}
 					catch(Boundary.EOB eob) {
-						out.write(data, 0, eob.index);
+						out.write(data, 0, eob.index - 2); // remove the last trailing \r\n
 						out.flush();
 						out.close();
 
