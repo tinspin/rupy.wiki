@@ -52,7 +52,7 @@ _This is simply a living method for DIY programmers aimed at eliminating latency
 
   1. Two subdomains per service, all virtually hosted, preferably across a cluster of distributed machines.
     * If you have more than _test_ and _live_ you are over engineering.
-    * On same machines if project is structurally sound (infinite thread loops solved).
+    * On same machines if project is new.
     * Port 80 only.
   1. All services should run on all machines and call each other vertically (localhost) if possible.
   1. Increase socket memory if you [serve large files](https://github.com/tinspin/rupy/wiki/Large-Files).
