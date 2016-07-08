@@ -34,7 +34,7 @@ _This is simply a living method for DIY programmers aimed at eliminating latency
     * Random means you have large enough unique ids for collisions to be infinitely rare:
       This is _**decentralized**_.
     * Local means your service owns and distributes it's unique ids:
-      This is _**distributed**_, the remote services will have to store id origin.
+      This is _**distributed**_, the other services will have to store id origin.
     * Remote means your service gets the unique id from another service:
       This is _**centralized**_, allows for one unique id across a larger network of services.
 
