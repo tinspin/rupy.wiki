@@ -50,7 +50,7 @@ _This is simply a living method for DIY programmers aimed at eliminating latency
 
 ### 5. Host ###
 
-  1. Two subdomains per service, all virtually hosted.
+  1. Two subdomains per service, all virtually hosted, preferably across a cluster of distributed machines.
     * If you have more than _test_ and _live_ you are over engineering.
     * On same machines if project is structurally sound (infinite thread loops solved).
     * Port 80 only.
