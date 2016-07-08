@@ -27,7 +27,7 @@ _This is simply a living method for DIY programmers aimed at eliminating latency
     * Index;
       * Text: use the file system.
       * Number: use memory. //TODO: Build number index for ROOT.
-    * Relations; use a file ([link](http://root.rupy.se/link)) or folder ([meta](http://root.rupy.se/meta)) graph.
+    * Relations; use a file- ([link](http://root.rupy.se/link)) or folder- ([meta](http://root.rupy.se/meta)) graph.
     * Full word search; [link](http://root.rupy.se/node/data/word/four)! //TODO: Make file index editable for ROOT.
   1. Your persistence should use HTTP.
   1. Synchronization of unique ids between services is either random, local or remote:
