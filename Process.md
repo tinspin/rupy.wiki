@@ -24,7 +24,9 @@ _This is simply a living method for DIY programmers aimed at eliminating latency
 
   1. If [persistence](https://github.com/tinspin/rupy/wiki/Storage) can be a file, make it a file.
   1. If you need:
-    * Index; use the file system.
+    * Index;
+      * Text: use the file system.
+      * Number: use memory or fire your necktie.
     * Relations; use a graph (link & meta).
     * Full word search; combine the [two](http://root.rupy.se/node/data/text/full%20text%20search)!
   1. Your persistence should use HTTP.
