@@ -54,7 +54,8 @@ _This is simply a living method for DIY programmers aimed at eliminating latency
     * If you have more than _test_ and _live_ you are over engineering.
     * On same machines if project is new or only one developer.
     * Port 80 only.
-  1. All services for one developer should run on many distributed machines and call each other vertically (localhost).
+  1. All services for one developer should run on many machines and call each other vertically (localhost).
+  1. Sand-boxed is better than Visualization (share memory and CPU).
   1. Increase socket memory if you [serve large files](https://github.com/tinspin/rupy/wiki/Large-Files).
   1. If it makes economical sense to use Akamai your software is probably bad.
   1. DNS Roundrobin across backbones allows for 100% uptime. But this requires a new kind of real-time distributed [persistence](https://github.com/tinspin/rupy/wiki/Storage).
