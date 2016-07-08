@@ -54,7 +54,7 @@ _This is simply a living method for DIY programmers aimed at eliminating latency
     * If you have more than _test_ and _live_ you are over engineering.
     * On same machines if project is new or only one developer.
     * Port 80 only.
-  1. All services for one developer should run on many machines and call each other vertically (localhost).
+  1. All services for one developer should run on many machines (for redundancy, scaling, backup) and call each other vertically (localhost).
   1. Sand-boxing is better than virtualization (share memory and CPU).
   1. All completely async, do not use sync database like MySQL, Oracle or Postgres.
   1. Increase socket memory if you [serve large files](https://github.com/tinspin/rupy/wiki/Large-Files).
