@@ -27,7 +27,7 @@ _This is simply a living method for DIY programmers aimed at eliminating latency
     * Index;
       * Text: use the file system.
       * Number: use memory or fire your necktie.
-    * Relations; use a graph (link & meta).
+    * Relations; use a graph ([link](http://root.rupy.se/link) & [meta](http://root.rupy.se/meta)).
     * Full word search; combine the [two](http://root.rupy.se/node/data/text/full%20text%20search)!
   1. Your persistence should use HTTP.
   1. Synchronization of unique ids between services is either random, local or remote:
