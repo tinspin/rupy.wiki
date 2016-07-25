@@ -16,7 +16,7 @@ The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</
 <br>
 Weighing 166KB, rupy is probably the smallest, fastest and most <br>
 energy efficient HTTP application server in the world. It also <br>
-contains a distributed async HTTP database.<br>
+contains a distributed async HTTP/JSON file database.<br>
 <br>
 With rupy you get a similar simplicity to interpreted development <br>
 (like php, ruby or node) but with high performance and seamless <br>
