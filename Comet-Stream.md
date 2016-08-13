@@ -45,6 +45,4 @@ be trying it at the same time.</blockquote>
 <blockquote>IE doesen't render until a certain amount is <br>
 received, so hold down F5 in <i>two</i> for a while.</blockquote>
 
-This code allows you to receive dynamic chunks with C#:
-
-[https://github.com/tinspin/fuse/blob/master/src/Fuse.cs](https://github.com/tinspin/fuse/blob/master/src/Fuse.cs)
+This code allows you to receive dynamic chunks with other languages: [C#](https://github.com/tinspin/fuse/blob/master/src/Fuse.cs) [C++](https://github.com/tinspin/fuse/blob/master/src/Fuse.cpp)
