@@ -19,7 +19,7 @@ The message energy price performance per second of the test included above:
 <tr><td>NEO(4)</td><td>150%</td><td>13.000</td><td>2</td><td><font color='red'><i>6.500</i></font></td><td>10</td><td><b>650</b></td><td>60C</td></tr>
 <tr><td>ONE(4)</td><td>200%</td><td>13.000</td><td>2.5 </td><td><font color='red'><i>5.200</i></font></td><td>10</td><td>520</td><td>70C</td></tr>
 <tr><td>RPi3(4)</td><td>130%</td><td>13.000</td><td>2 </td><td><font color='red'><i>6.500</i></font></td><td>50</td><td>130</td><td>60C</td></tr>
-<tr><td>RPi2(4)</td><td>200%</td><td>6.500</td><td>1.5 </td><td><font color='red'><i>4.333</i></font></td><td>30</td><td>216.6</td></tr>
+<tr><td>RPi2(4)</td><td>200%</td><td>6.500</td><td>1.5 </td><td><font color='red'><i>4.333</i></font></td><td>30</td><td>144.4</td></tr>
 <tr><td>RPi1(1)</td><td>100%</td><td>1.000</td><td>2 </td><td>500</td><td>35</td><td>14.2</td></tr></tbody></table>
 
 `*` With same small heatsink, no case.
