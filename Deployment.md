@@ -1,4 +1,4 @@
-_This is an old file, from back when rupy was "just" a application server, that does not describe how to deploy the distributed system. Let's just say it involves the root.txt configuration file and a yet unreleased hot deployed host driver with build in DNS server for now._
+_This is an old file, from back when rupy was "just" a application server, that does not describe how to deploy the distributed system. Let's just say it involves the root.txt configuration file and a yet unreleased hot deployed host driver with built-in DNS server for now._
 
 The classloader in rupy is very simplistic, so you have to be careful how you write your hot-deployable code and what you store in the session. We recommend that you don't store hot-deployed classes with the `Session.put(key, value)` method, since `Session.get(key)` will throw a `ClassCastException` if you hot-deploy your application.
 
