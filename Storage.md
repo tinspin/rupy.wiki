@@ -7,6 +7,7 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 Update Nov 2016: So after a week of production running I have a few pointers to how well ROOT works and a few gotchas:
 
 - Performance is stellar. This thing can handle many tens of thousands requests per second on AWS T2 Micro nodes.
+- Extremely stable, not a single failure after 900.000 distributed saves.
 - Bandwidth is ok.
 - Disk space used is very large, for our project ~50KB per user... you need large disks. I'm going to mount "external" drives in AWS to seamlessly transition into more sustainable setup.
 - You need to use tar.gz to backup/rebuild nodes, it preserves hard links, also you need to use linux when handling the data since Windows neither supports hard links nor upper/lower case files/folders.
