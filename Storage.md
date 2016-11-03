@@ -4,6 +4,8 @@
 
 This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 
+***
+
 <b>Update Nov 2016</b>: So after a week of production running I have a few pointers to how well ROOT works and a few gotchas:
 
 - Performance is stellar. This thing can handle many tens of thousands of updates per second on AWS T2 Micro nodes over a 3 node intercontinental cluster.
@@ -12,6 +14,8 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 - Disk space used is very large, for our project ~50KB per user... you need large disks. I'm going to mount "external" drives in AWS to seamlessly transition into more sustainable setup.
 - You need to use tar to backup/rebuild nodes, it preserves hard links.
 - The upshot from the disk space requirements is runtime speed and gzip 100x compress-ability for backup/recovery.
+
+***
 
 For true redundancy you need to use some custom cluster database since we [host](http://host.rupy.se) across multiple colocations!
 Ordinary databases are not secure or redundant in a distributed cluster environment out of the box, but most of all:
