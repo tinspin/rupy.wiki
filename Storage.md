@@ -10,8 +10,8 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 - Extremely stable, not a single failure after 900.000 distributed saves.
 - Bandwidth is ok.
 - Disk space used is very large, for our project ~50KB per user... you need large disks. I'm going to mount "external" drives in AWS to seamlessly transition into more sustainable setup.
-- You need to use tar.gz to backup/rebuild nodes, it preserves hard links, also you need to use linux when handling the data since Windows neither supports hard links nor upper/lower case files/folders.
-- The upshot from the disk space requirements is runtime speed and 100x compress-ability for backup/recovery.
+- You need to use tar to backup/rebuild nodes, it preserves hard links.
+- The upshot from the disk space requirements is runtime speed and gzip 100x compress-ability for backup/recovery.
 
 For true redundancy you need to use some custom cluster database since we [host](http://host.rupy.se) across multiple colocations!
 Ordinary databases are not secure or redundant in a distributed cluster environment out of the box, but most of all:
