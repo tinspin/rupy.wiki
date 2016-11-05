@@ -32,8 +32,8 @@ dynamic data.<br>
 <br>
 Tested with siege, rupy performs ~1.000 messages per second <br>
 on a raspberry pi 1 (try the competition for that). If you want a real- <br>
-world example of rupy in action head over to <a href='https://github.com/tinspin/sprout'>sprout</a>; a simple <br>
-blogger.<br>
+world example of rupy in action head over to <a href='http://store.steampowered.com/app/486310/'>Meadow</a>; a simple <br>
+MMO.<br>
 <br>
 <table><thead><th> <i>Features</i>           </th><th> <i>Status Codes</i>            </th><th> <i>Headers</i>       </th></thead><tbody>
 <tr><td> Non-Blocking IO      </td><td> 200 OK                    </td><td> X-Forwarded-For </td></tr>
