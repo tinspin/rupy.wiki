@@ -1,4 +1,4 @@
-<font color='red'><i><b>This covers Javascript longpoll</b></i></font> for custom client and Flash use [cometstream](https://github.com/tinspin/rupy/wiki/Comet-Stream).
+<font color='red'><i><b>This covers Javascript longpoll</b></i></font> which is "deprecated" since only IE7 (0.1% of global users) requires it, use [cometstream](https://github.com/tinspin/rupy/wiki/Comet-Stream) instead.
 
 | XHR | XMLHttpRequest |
 |:----|:---------------|
