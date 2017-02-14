@@ -46,7 +46,7 @@ TODO:
   1. optimize full word search
   1. _drop node_ & ~~_tear meta_~~
   1. add trie to word index (move to meta?)
-  1. add merkle to link index
+  1. add merkle to link index (100% write uptime consensus)
 
 Source: [User](http://root.rupy.se/code?path=/User.java), [Root](http://root.rupy.se/code?path=/Root.java)
 
