@@ -15,7 +15,7 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 - You need to use tar to backup/rebuild nodes, it preserves hard links.
 - The upshots from the disk space requirements are failure resistance (100% read uptime), simplicity (development and maintenance), runtime speed and scalability (globally distributed load balancing) and gzip 100x compress-ability for backup/recovery.
 
-<b>Update Feb 2017</b>: Now you can change disk-size without stopping a server on AWS: https://aws.amazon.com/blogs/aws/amazon-ebs-update-new-elastic-volumes-change-everything/
+<b>Update Feb 2017</b>: Now you can change disk-size without stopping an instance on AWS: https://aws.amazon.com/blogs/aws/amazon-ebs-update-new-elastic-volumes-change-everything/
 
 ***
 
