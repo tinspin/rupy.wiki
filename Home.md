@@ -22,7 +22,7 @@ With rupy you get a similar simplicity to interpreted development <br>
 (like php, ruby or node) but with high performance and seamless <br>
 complete product hot-deployment across a cluster!<br>
 <br>
-This enables you to work against some remote server with external <br>
+This enables you to work against many remote servers with external <br>
 integrations and other team members at zero turnaround and <br>
 downtime!<br>
 <br>
