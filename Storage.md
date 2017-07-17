@@ -8,7 +8,7 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 
 - Performance is stellar. This thing can handle many tens of thousands of updates per second over a 3x AWS T2 Micro node intercontinental cluster.
 - Extremely stable, not a single failure after 3 million distributed saves across the planet.
-- Bandwidth is ok. (since it's free on AWS)
+- Bandwidth is ok. (since it's free on AWS, might be a gotcha on Google Cloud)
 - Disk space used is very large, for our project ~50KB per user... you need large disks.
 - You need to use tar to backup/rebuild nodes, it preserves hard links.
 - The upshots from the disk space requirements are failure resistance (100% read uptime), simplicity (development and maintenance), runtime speed and scalability (globally distributed load balancing) and gzip 100x compress-ability for backup/recovery.
