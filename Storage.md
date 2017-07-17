@@ -6,7 +6,7 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 
 <b>Update Nov 2016</b>: So after a week of production running I have a few pointers to how well ROOT works and a few gotchas:
 
-- Performance is stellar. This thing can handle many tens of thousands of updates per second on AWS T2 Micro nodes over a 3 node intercontinental cluster.
+- Performance is stellar. This thing can handle many tens of thousands of updates per second over a 3x AWS T2 Micro node intercontinental cluster.
 - Extremely stable, not a single failure after 3 million distributed saves across the planet.
 - Bandwidth is ok. (since it's free on AWS)
 - Disk space used is very large, for our project ~50KB per user... you need large disks.
