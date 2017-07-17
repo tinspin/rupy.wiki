@@ -63,6 +63,11 @@ _This is simply a living method for DIY programmers aimed at eliminating latency
   1. If it makes economical sense to use Akamai your software is probably bad.
   1. DNS Roundrobin across backbones allows for 100% uptime. But this requires a new kind of real-time distributed [persistence](https://github.com/tinspin/rupy/wiki/Storage).
   1. Install, configure, [monitor](http://monitor.rupy.se) and notify yourself; even the hardcore [stuff](http://one.rupy.se/panel).
+  1. AWS is "stable" but very expensive, the credit system is frustrating and the position of the regions are bad. I now use Google Cloud: <a href="http://host.binarytask.com">host.binarytask.com</a>
+
+### 6. Controversial ###
+
+  1. I would stay away from HTTPS and websockets. I could argue why, but it would be a waste of time. Instead I present the solutions I built that replaces them: I hash the password in the <a href="https://github.com/tinspin/rupy/blob/master/src/se/rupy/http/User.java">client</a> and I use simple HTTP <a href="https://github.com/tinspin/fuse/blob/master/res/play.html">comet-stream</a> for real-time data.
 
 **<sup>1</sup>** Micro Service Oriented Architecture an evolution of [Microservices](http://martinfowler.com/articles/microservices.html) and [SOA](http://queue.acm.org/detail.cfm?id=1142065).<br>
 <b><sup>2</sup></b> If two people choose the exact same tools they can work on the same service; the whole point is that nobody should have to compromise with their tools. The work should not be to configure others tools, but to design a specific product with clear separation of responsibilities between developers.<br>
