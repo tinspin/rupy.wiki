@@ -6,7 +6,7 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 
 <b>Update Nov 2016</b>: So after a week of production running I have a few pointers to how well ROOT works and a few gotchas:
 
-- Edit 31 July 17! You need to configure your file system with alot of inodes, I will find out how to do this best on AWS and Google Cloud in the coming week!
+- You need to configure your file system with alot of inodes if you can, in our setup the default inode ratio is 4x to big (at 7GB data we ran out of inodes on a 30GB disk with ~2 million inodes) So either you need oversized disks or you need to fiddle with partitioning/creating/mounting your own filesystem.
 - Performance is stellar. This thing can handle many tens of thousands of updates per second over a 3x AWS T2 Micro node intercontinental cluster.
 - Extremely stable, not a single failure after 3 million distributed saves across the planet.
 - Bandwidth is ok. (since it's free on AWS, might be a gotcha on Google Cloud)
