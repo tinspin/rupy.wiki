@@ -6,7 +6,6 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 
 <b>Update Nov 2016</b>: So after a week of production running I have a few pointers to how well ROOT works and a few gotchas:
 
-- You need to configure your file system with alot of inodes if you can, in our setup the default inode ratio is 4x to big (at 7GB data we ran out of inodes on a 30GB disk with ~2 million inodes) So either you need oversized disks or you need to fiddle with partitioning/creating/mounting your own filesystem.
 - Performance is stellar. This thing can handle many tens of thousands of updates per second over a 3x AWS T2 Micro node intercontinental cluster.
 - Extremely stable, not a single failure after 3 million distributed saves across the planet.
 - Bandwidth is ok. (since it's free on AWS, might be a gotcha on Google Cloud)
@@ -15,6 +14,8 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 - The upshots from the disk space requirements are failure resistance (100% read uptime), simplicity (development and maintenance), runtime speed and scalability (globally distributed load balancing) and gzip 100x compress-ability for backup/recovery.
 
 <b>Update Feb 2017</b>: Now you can change disk-size without stopping an instance on AWS: https://aws.amazon.com/blogs/aws/amazon-ebs-update-new-elastic-volumes-change-everything/
+
+<b>Update Jul 2017</b>: You need to configure your file system with alot of inodes if you can, in our setup the default inode ratio is 4x to big (at 7GB data we ran out of inodes on a 30GB disk with ~2 million inodes) So either you need oversized disks or you need to fiddle with partitioning/creating/mounting your own filesystem.
 
 ***
 
