@@ -15,7 +15,7 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 
 <b>Update Feb 2017</b>: Now you can change disk-size without stopping an instance on AWS: https://aws.amazon.com/blogs/aws/amazon-ebs-update-new-elastic-volumes-change-everything/
 
-<b>Update Jul 2017</b>: You need to configure your file system with alot of inodes if you can, in our setup the default inode ratio is 4x to big (at 7GB data we ran out of inodes on a 30GB disk with ~2 million inodes) so either you need oversized disks or you need to fiddle with partitioning/creating/mounting your own filesystem.
+<b>Update Jul 2017</b>: You need to configure your file system with alot of inodes if you can, in our setup the default inode ratio is 4x to big (at 7GB data we ran out of inodes on a 30GB disk with ~2 million inodes) so either you need oversized disks or you need to fiddle with partitioning/creating/mounting your own filesystem. Also blocks might be better at 1024 or 512 bytes.
 
 ***
 
