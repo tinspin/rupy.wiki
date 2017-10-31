@@ -15,7 +15,11 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 
 <b>Update Feb 2017</b>: Now you can change disk-size "without stopping" (don't know about that, but I'm sure it resizes properly if you reboot) an instance on AWS: https://aws.amazon.com/blogs/aws/amazon-ebs-update-new-elastic-volumes-change-everything/
 
-<b>Update Jul 2017</b>: You need to configure your file system with alot of inodes if you can, in our setup the default inode ratio is 4x to big (at 7GB data we ran out of inodes on a 30GB disk with ~2 million inodes) so either you need oversized disks or you need to fiddle with partitioning/creating/mounting your own filesystem. Also blocks might be better at 1024 or 512 bytes.
+<b>Update Jul 2017</b>: You need to configure your file system with alot of inodes if you can, in our setup the default inode ratio is 4x to big (at 7GB data we ran out of inodes on a 30GB disk with ~2 million inodes) so either you need oversized disks or you need to fiddle with partitioning/creating/mounting your own filesystem. Also blocks might be better at 1024 bytes.
+
+<b>Update Nov 2017</b>: On GCE follow this tutorial for setting up a disk with small ext4 file type and mount that as the app/ folder: http://clouds.freeideas.cz/subdom/clouds/2016/04/26/format-and-mount-new-persistent-disk/
+
+You just have to add the type to one command: sudo mkfs.ext4 <b>-T small</b> and once the folder is mounted verify the inode count with df -i.
 
 ***
 
