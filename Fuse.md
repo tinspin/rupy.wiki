@@ -97,13 +97,8 @@ public class Fuse extends Service {
 			event.query().put("time", System.currentTimeMillis());
 
 			Http[] http = new Http[2];
-
-			String path = "/v1/public/yql" +
-			"?q=select%20*%20from%20yahoo.finance.xchange%20where%20pair%20in%20(%22USDSEK%22)" +
-			"&format=json&env=store%3A%2F%2Fdatatables.org%2Falltableswithkeys";
-
 			http[0] = new Http("one", "strip.rupy.se", "/?a=martin+kellerman&body", event);
-			http[1] = new Http("two", "query.yahooapis.com", path, event);
+			http[1] = new Http("two", "www.hemlistan.se", "/?b&s=1", event);
 
 			for(int i = 0; i < http.length; i++) {
 				// The 10 at the end is very important.
