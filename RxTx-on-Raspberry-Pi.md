@@ -1,6 +1,6 @@
 <font color='red'><b><i>NEW</i></b></font> [Radio Mesh](http://radiomesh.org) is an example of RxTx hot-deploy with rupy.
 
-Edit 01/01/2018: Working on LoRa with SPI (radio) and combined I2C hat (screen/input/motor driver) right now!
+Edit 01/01/2018: Working on LoRa with SPI (radio) and combined I2C hat (screen+input, motor driver or SNES mini controller) right now!
 
 Now I have added so that you can hot-deploy to your pi with rupy on projects that use a COM port integration to increase development speed of all your Java hardware projects.
 
