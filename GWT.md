@@ -1,4 +1,4 @@
-<font color='red'><b><i>NEW</i></b></font> [bitcoinbankbook.com](http://bitcoinbankbook.com) is an example of GWT on rupy.
+<font color='red'><b><i>NEW</i></b></font> [bank.rupy.se](http://bank.rupy.se) is an example of GWT on rupy.
 
 **Decode, invoke and encode**
 
