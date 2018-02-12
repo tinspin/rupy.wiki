@@ -26,7 +26,7 @@ You just have to add the type to one command: sudo mkfs.ext4 <b>-T small</b> and
 For true redundancy you need to use some custom cluster database since we [host](http://host.rupy.se) across multiple colocations!
 Ordinary databases are not secure or redundant in a distributed cluster environment out of the box, but most of all:
 
-> _Database clients don't use async HTTP; you can't scale them easily._
+> _Database clients don't use async HTTP; you can't scale them across continents._
 
 On the other hand modern file systems can now index (ext4) and async is becoming common place; See the entry on [FUSE](https://github.com/tinspin/rupy/wiki/Fuse) to learn more on how you can scale any [µSOA](https://github.com/tinspin/rupy/wiki/Process) cluster with async HTTP.
 
