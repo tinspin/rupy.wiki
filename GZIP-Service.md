@@ -42,4 +42,4 @@ public static class GZIPService extends Service {
 }
 ```
 
-You could also zip the files before deployment.
+You could also zip the files before deployment. Actually you should only zip data that either compresses very well or that can be cached, otherwise it's a waste of CPU. In the future rupy might do this automatically for static files.
