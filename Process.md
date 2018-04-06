@@ -2,6 +2,9 @@
 
 _This is simply a living method for DIY programmers aimed at eliminating latency in production._
 
+"Your software should be agile, not your process. Your process should be "disturb as little as possible".
+Either you code or you get out of the way and take responsibility for the people that code by slowing them down just enough to trust them." Me on Hacker News (got 5 upvotes)
+
 ### 1. Guide ###
 
   1. **µSOA<sup>1</sup>**: _One developer per microservice.**<sup>2</sup>**_ HTTP is the only interface between _everything_.
