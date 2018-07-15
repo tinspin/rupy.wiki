@@ -11,7 +11,7 @@ sudo apt-get install librxtx-java
 Example code:
 
 ```
-public class Router extends Daemon.Com {
+public class Router extends Daemon.ComPort {
    static Daemon daemon;
    static Router router;
    
@@ -72,7 +72,7 @@ public class Router extends Daemon.Com {
       }
    }
 
-   public static class Receiver implements Daemon.Listen {
+   public static class Receiver implements Daemon.ComListener {
       StringBuilder builder = new StringBuilder();
       
       Daemon daemon;
