@@ -2,7 +2,7 @@
 
 <font color='green'><i>THE µSOA PLATFORM</i></font>
 
-Rupy is <a href="http://www.reactivemanifesto.org">Reactive</a>.
+Rupy is <a href="http://www.reactivemanifesto.org">Reactive</a>. Rupy is Joint (on the same memory) <a href="https://www.quora.com/What-is-the-difference-between-concurrency-and-parallelism">Parallel</a>.
 
 "I still fervently believe that the only way to make software <br>
 secure, reliable, and fast is to make it small. Fight Features." - Andrew S. Tanenbaum
