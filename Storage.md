@@ -21,8 +21,6 @@ This requires latest [rupy](http://rupy.se/rupy.zip) in hosted mode.
 
 You just have to add the type to one command: sudo mkfs.ext4 <b>-T small</b> and once the folder is mounted verify the inode count with df -i.
 
-Edit: with more experience you should use these settings: mkfs.ext4 -b 1024 -i 2048 -I 128 because you need more inodes, this will waste alot more data in storing the inode table but better safe than sorry (better run out of disk that can be used, than run out of inodes and pay for disk space you cannot use!)
-
 ***
 
 For true redundancy you need to use some custom cluster database since we [host](http://host.rupy.se) across multiple colocations!
