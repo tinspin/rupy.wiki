@@ -105,7 +105,7 @@ public class Router extends Daemon.ComPort {
          try {
             while((length = this.in.read(data)) > -1) {
                try {
-                  router.listen.read(data, length);
+                  router.listener.read(data, length);
                }
                catch(Exception e) {
                   e.printStackTrace();
