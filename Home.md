@@ -39,11 +39,12 @@ MMO.<br>
 <br>
 <table><thead><th> <i>Features</i>           </th><th> <i>Status Codes</i>            </th><th> <i>Headers</i>       </th></thead><tbody>
 <tr><td> Non-Blocking IO      </td><td> 200 OK                    </td><td> X-Forwarded-For </td></tr>
-<tr><td> Asynchronous Push    </td><td> 302 Found                 </td><td> Cache-Control   </td></tr>
-<tr><td> Chunked Transfer     </td><td> 304 Not Modified          </td><td> Set-Cookie      </td></tr>
-<tr><td> Session Timeout      </td><td> 400 Bad Request           </td><td> Cookie          </td></tr>
-<tr><td> True<b><sup>4</sup></b> Hot-Deploy </td><td> 404 Not Found             </td><td>                 </td></tr>
-<tr><td> Filter Chain         </td><td> 500 Internal Server Error </td><td>                 </td></tr>
+<tr><td> Asynchronous Push    </td><td> 206 Partial Content       </td><td> Cache-Control   </td></tr>
+<tr><td> Chunked Transfer     </td><td> 302 Found                 </td><td> Set-Cookie      </td></tr>
+<tr><td> Session Timeout      </td><td> 304 Not Modified          </td><td> Cookie          </td></tr>
+<tr><td> True<b><sup>4</sup></b> Hot-Deploy </td><td> 400 Bad Request           </td><td>                 </td></tr>
+<tr><td> Filter Chain         </td><td> 404 Not Found             </td><td>                 </td></tr>
+<tr><td>                      </td><td> 500 Internal Server Error </td><td>                 </td></tr>
 <tr><td>                      </td><td> 505 Not Supported         </td><td>                 </td></tr></tbody></table>
 
 <b><sup>1</sup></b> Not as overengineered as websockets.<br>
