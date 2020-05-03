@@ -11,6 +11,10 @@ secure, reliable, and fast is to make it small. Fight Features." - Andrew S. Tan
 
 "Rupy's so focused it's an example in design." - polotics on HN
 
+Why Rupy is using Java:
+
+"While I'm on the topic of concurrency I should mention my far too brief chat with Doug Lea. He commented that multi-threaded Java these days far outperforms C, due to the memory management and a garbage collector. If I recall correctly he said "only 12 times faster than C means you haven't started optimizing"." - Martin Fowler (https://martinfowler.com/bliki/OOPSLA2005.html)
+
 The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a>, latest javadoc here: <a href='http://rupy.se/doc'>doc</a>.<br>
 <br>
 <font color='purple'><i>NEW</i></font> - Async <a href='https://github.com/tinspin/rupy/wiki/Fuse'>FUSE</a> and <a href='https://github.com/tinspin/rupy/wiki/Storage'>ROOT</a> cloud database.<br>
