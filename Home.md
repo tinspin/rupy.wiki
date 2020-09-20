@@ -13,9 +13,9 @@ secure, reliable, and fast is to make it small. Fight Features." - Andrew S. Tan
 
 Why Rupy is using Java:
 
-"While I'm on the topic of concurrency I should mention my far too brief chat with Doug Lea. He commented that multi-threaded Java these days far outperforms C, due to the memory management and a garbage collector. If I recall correctly he said "only 12 times faster than C means you haven't started optimizing"." - Martin Fowler https://martinfowler.com/bliki/OOPSLA2005.html
+_"While I'm on the topic of concurrency I should mention my far too brief chat with Doug Lea. He commented that multi-threaded Java these days far outperforms C, due to the memory management and a garbage collector. If I recall correctly he said "only 12 times faster than C means you haven't started optimizing"."_ - Martin Fowler https://martinfowler.com/bliki/OOPSLA2005.html
 
-"Many lock-free structures offer atomic-free read paths, notably concurrent containers in garbage collected languages, such as ConcurrentHashMap in Java. Languages without garbage collection have fewer straightforward options, mostly because safe memory reclamation is a hard problem..." - Travis Downs https://travisdowns.github.io/blog/2020/07/06/concurrency-costs.html
+_"Many lock-free structures offer atomic-free read paths, notably concurrent containers in garbage collected languages, such as ConcurrentHashMap in Java. Languages without garbage collection have fewer straightforward options, mostly because safe memory reclamation is a hard problem..."_ - Travis Downs https://travisdowns.github.io/blog/2020/07/06/concurrency-costs.html
 
 The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a>, latest javadoc here: <a href='http://rupy.se/doc'>doc</a>.<br>
 <br>
