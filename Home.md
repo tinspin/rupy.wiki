@@ -6,10 +6,10 @@ Rupy is <a href="http://www.reactivemanifesto.org">Reactive</a>.
 
 Rupy is Joint (on the same memory) <a href="https://www.quora.com/What-is-the-difference-between-concurrency-and-parallelism">Parallel</a>.
 
-"I still fervently believe that the only way to make software <br>
-secure, reliable, and fast is to make it small. Fight Features." - Andrew S. Tanenbaum
+_"I still fervently believe that the only way to make software <br>_
+_secure, reliable, and fast is to make it small. Fight Features."_ - Andrew S. Tanenbaum
 
-"Rupy's so focused it's an example in design." - polotics on HN
+_"Rupy's so focused it's an example in design."_ - polotics on HN
 
 Why Rupy is using Java:
 
