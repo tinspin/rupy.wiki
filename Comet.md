@@ -2,7 +2,7 @@
 
 | XHR | XMLHttpRequest |
 |:----|:---------------|
-| XDR**<sup>1</sup>** | Cross Domain Request |
+| XDR<sup>1</sup> | Cross Domain Request |
 
 _First, try either the [XHR](http://sprout.rupy.se) **or<sup>2</sup>** [XDR](http://hemlistan.se/om) chat demo, it's the little black box in the bottom right corner!_
 
