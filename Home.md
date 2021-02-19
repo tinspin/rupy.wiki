@@ -17,7 +17,7 @@ _"While I'm on the topic of concurrency I should mention my far too brief chat w
 
 _"Many lock-free structures offer atomic-free read paths, notably concurrent containers in garbage collected languages, such as ConcurrentHashMap in Java. Languages without garbage collection have fewer straightforward options, mostly because safe memory reclamation is a hard problem..."_ - Travis Downs https://travisdowns.github.io/blog/2020/07/06/concurrency-costs.html
 
-The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a> (right-click select "Save link as..." and press Discard in the bottom left for Chrome that blocks HTTP download of .zip files without any information!), latest javadoc here: <a href='http://rupy.se/doc'>doc</a>.<br>
+The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a> (right-click select "Save link as..." and press the up arrow in the bottom left and select Keep for Chrome that blocks HTTP download of .zip files without any information!), latest javadoc here: <a href='http://rupy.se/doc'>doc</a>.<br>
 <br>
 <font color='purple'><i>NEW</i></font> - Async <a href='https://github.com/tinspin/rupy/wiki/Fuse'>FUSE</a> and <a href='https://github.com/tinspin/rupy/wiki/Storage'>ROOT</a> cloud database.<br>
 <font color='red'><i>NEW</i></font> - Version <a href='http://rupy.se/rupy.zip'>1.1</a> with real-time <a href='https://github.com/tinspin/rupy/wiki/Comet-Stream'>cometstream</a><b><sup>1</sup></b>.<br>
