@@ -70,7 +70,7 @@ Either you code or you get out of the way and take responsibility for the people
 
 ### 6. Controversial ###
 
-  1. I would stay away from HTTPS and websockets. I could argue why, but it would be a waste of time. Instead I present the solutions I built that replaces them: I hash the password with a one-time salt in the <a href="https://github.com/tinspin/rupy/blob/master/src/se/rupy/http/User.java">client</a> and I use simple HTTP <a href="https://github.com/tinspin/fuse/blob/master/res/play.html">comet-stream</a> for real-time data.
+  1. I would stay away from HTTPS and websockets. I could argue why, but it would be a waste of time. Instead I present the solutions I built that replaces them: I hash the password with a one-time salt (<a href="https://datatracker.ietf.org/doc/html/rfc2289">RFC2289</a>) in the <a href="https://github.com/tinspin/rupy/blob/master/src/se/rupy/http/User.java">client</a> and I use simple HTTP <a href="https://github.com/tinspin/fuse/blob/master/res/play.html">comet-stream</a> for real-time data.
 
 **<sup>1</sup>** Micro Service Oriented Architecture an evolution of [Microservices](http://martinfowler.com/articles/microservices.html) and [SOA](http://queue.acm.org/detail.cfm?id=1142065).<br>
 <b><sup>2</sup></b> If two people choose the exact same tools they can work on the same service; the whole point is that nobody should have to compromise with their tools. The work should not be to configure others tools, but to design a specific product with clear separation of responsibilities between developers.<br>
