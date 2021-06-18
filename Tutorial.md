@@ -12,7 +12,7 @@
 
 ### remote ###
 
-> If you wan't to deploy to [host.rupy.se](http://host.rupy.se) you can follow the **local** tutorial above with these changes:
+> If you want to deploy to [host.rupy.se](http://host.rupy.se) you can follow the **local** tutorial above with these changes:
 
   1. You need to edit the _page/build.xml_ script with your domain and the password given to you when you register at [host.rupy.se](http://host.rupy.se).
   1. You should run _ant remote_ instead of _ant local_.
