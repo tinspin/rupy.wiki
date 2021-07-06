@@ -17,6 +17,8 @@ _"While I'm on the topic of concurrency I should mention my far too brief chat w
 
 _"Many lock-free structures offer atomic-free read paths, notably concurrent containers in garbage collected languages, such as ConcurrentHashMap in Java. Languages without garbage collection have fewer straightforward options, mostly because safe memory reclamation is a hard problem..."_ - Travis Downs https://travisdowns.github.io/blog/2020/07/06/concurrency-costs.html
 
+-"Inspired by the apparent success of Java's new memory model, many of the same people set out to define a similar memory model for C++, eventually adopted in C++11." - https://research.swtch.com/plmm
+
 The latest build can be found here: <a href='http://rupy.se/rupy.zip'>rupy.zip</a> (For Chrome; right-click select "Save link as..." and press the up arrow in the bottom left and select "Keep", you can fix this permanently by going to chrome://flags and disabling #treat-unsafe-downloads-as-active-content. For any Chrome devs. reading; .zip does not execute), latest javadoc here: <a href='http://rupy.se/doc'>doc</a>.<br>
 <br>
 <font color='purple'><i>NEW</i></font> - Async <a href='https://github.com/tinspin/rupy/wiki/Fuse'>FUSE</a> and <a href='https://github.com/tinspin/rupy/wiki/Storage'>ROOT</a> cloud database.<br>
