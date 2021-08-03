@@ -4,7 +4,7 @@
 
 Rupy is <a href="http://www.reactivemanifesto.org">Reactive</a>.
 
-Rupy is Joint (on the same memory) <a href="https://www.quora.com/What-is-the-difference-between-concurrency-and-parallelism">Parallel</a>.
+Rupy is Atomic <a href="https://www.quora.com/What-is-the-difference-between-concurrency-and-parallelism">Parallel</a>.
 
 _"I still fervently believe that the only way to make software <br>_
 _secure, reliable, and fast is to make it small. Fight Features."_ - Andrew S. Tanenbaum
