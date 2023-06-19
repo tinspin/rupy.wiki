@@ -97,8 +97,8 @@ public class Fuse extends Service {
 			event.query().put("time", System.currentTimeMillis());
 
 			Http[] http = new Http[2];
-			http[0] = new Http("one", "strip.rupy.se", "/?a=martin+kellerman&body", event);
-			http[1] = new Http("two", "www.hemlistan.se", "/?b&s=1", event);
+			http[0] = new Http("one", "root.rupy.se", "/node/user/key/TvaaS3cqJhQyK6sn", event);
+			http[1] = new Http("two", "root.rupy.se", "/meta/user/data/fuse", event);
 
 			for(int i = 0; i < http.length; i++) {
 				// The 10 at the end is very important.
